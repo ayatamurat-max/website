@@ -16,9 +16,8 @@ const post: Post = {
     fr,
     bg,
     tr: {
-      title: 'Burun yıkarken hangi suyu kullanmalıyız?',
-      description:
-        'İçebildiğiniz bir suyu burnunuza vermek her zaman güvenli değil. Burun yıkamasında hangi su kullanılmalı, musluk suyu ne zaman uygun olur, yıkama doğru nasıl yapılır?',
+      title: "Burun Yıkamada Hangi Su Kullanılır? Musluk, Şişe, Kaynatılmış",
+      description: "Burun yıkama suyu nasıl hazırlanır, hangi su güvenli, hangisi tehlikeli? KBB uzmanı Op. Dr. Murat Ayata açıklıyor.",
       readMinutes: 4,
       body: [
         { type: 'p', text: 'İçebildiğiniz bir suyu burnunuza vermek her zaman güvenli değil. Burun yıkaması yapıyorsanız, kullandığınız su en az yıkamanın kendisi kadar önemli.' },
@@ -80,9 +79,8 @@ const post: Post = {
       ],
     },
     en: {
-      title: 'Which water should you use for nasal rinsing?',
-      description:
-        'Water that is safe to drink is not always safe to put into your nose. Which water should you use for a nasal rinse, when is tap water acceptable, and how should a rinse be done?',
+      title: "Tap, Bottled or Boiled? Safe Water for Nasal Rinsing",
+      description: "Can you use bottled or mineral water for a nasal rinse? An ENT surgeon explains which water is safe, which can be dangerous and how to prepare it.",
       readMinutes: 4,
       body: [
         { type: 'p', text: 'Water that you can drink is not always safe to put into your nose. If you rinse your nose, the water you use is at least as important as the rinse itself.' },

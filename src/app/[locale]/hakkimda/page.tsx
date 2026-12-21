@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import { Metadata } from 'next';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
@@ -15,7 +17,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 const TIMELINE_KEYS = ['born', 'school', 'medicine', 'residency', 'state', 'private', 'clinic'] as const;
 const MEMBERSHIP_KEYS = ['m1', 'm2', 'm3', 'm4'] as const;
 
-export default function Hakkimda() {
+export default function Hakkimda({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   const t = useTranslations('AboutMe');
   const contact = primaryContact(useLocale());
   const name = useTranslations('Header')('title');

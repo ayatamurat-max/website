@@ -34,3 +34,11 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Blog yazılarını zamanlama
+
+- Her yazının `date` alanı yayın günüdür. Tarih ileriyse yazı o güne kadar sitede, listelerde ve site haritasında görünmez; günü gelince en geç bir iki saat içinde kendiliğinden açılır (yeni yayın/deploy gerekmez).
+- `draft: true` olan yazı tarihi gelse de yayımlanmaz.
+- Bütün yazıları kendi bilgisayarınızda görmek için: `BLOG_PREVIEW=1 npm run dev`. Bu değişkeni canlı sitede kullanmayın.
+- Metin içinde `[bağlantı metni](/adres)` yazılabilir; henüz yayımlanmamış yazıya verilen bağlantı düz metin olarak görünür.
+- Etkileşimli araçların metinleri: `src/content/tools/`.

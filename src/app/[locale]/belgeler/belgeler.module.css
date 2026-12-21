@@ -668,3 +668,10 @@
     display: none !important;
   }
 }
+
+.procLink {
+  display: inline-block;
+  margin: 0.75rem 0;
+  color: var(--color-secondary);
+  font-weight: 600;
+}

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { getReviews, getSummary, reviewsAllowed, SOURCE_NAME } from '@/content/reviews';
 import data from '@/content/reviews/reviews.json';
@@ -31,6 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function ReviewsPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   if (!reviewsAllowed(locale)) notFound();
   const t = await getTranslations({ locale, namespace: 'Reviews' });
   const summary = getSummary(locale);

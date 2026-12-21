@@ -18,9 +18,8 @@ const post: Post = {
     fr,
     bg,
     en: {
-      title: 'How much does rhinoplasty cost in Turkey? Surgery fee and total budget',
-      description:
-        'Rhinoplasty in Turkey: my fee is €2,300 including pre-operative tests. What is included, what is not, how long to stay and how much to budget in total.',
+      title: "Nose Job Cost in Turkey: €2,300 Rhinoplasty and What It Includes",
+      description: "My fee for a standard first rhinoplasty (nose job) in Türkiye is €2,300 with tests, anaesthesia and one night in hospital. What is included, what is not, and the total budget.",
       readMinutes: 7,
       body: [
         { type: 'p', text: 'If you are researching rhinoplasty in Turkey, you have probably come across very different prices. A difference of several thousand euros for the same operation is confusing. On top of that, some centres publish only the surgery fee, while others offer packages that bundle hotels, transfers and various services.' },

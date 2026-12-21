@@ -2,6 +2,7 @@ import type { PostTranslation } from '../../types';
 
 const t: PostTranslation = {
   title: 'Rhinoplastik im Ausland: Wie lange bleiben, allein reisen und was nach der Heimkehr passiert',
+  seoTitle: "Rhinoplastik im Ausland: Wie lange bleiben, wann fliegen?",
   description:
     'Ein praktischer Leitfaden für internationale Patientinnen und Patienten, die für eine Rhinoplastik nach Kırklareli kommen: wie lange Sie bleiben sollten, wann die Schienen entfernt werden, allein reisen, Nachsorge nach der Rückkehr und warum die Nähe zur Grenze wichtig ist.',
   readMinutes: 5,
@@ -50,6 +51,9 @@ const t: PostTranslation = {
         'Besprechen Sie Ihren Nachsorgeplan nach der Rückkehr und wie Sie Fotos schicken.',
       ],
     },
+    { type: 'h2', text: "Wann dürfen Sie nach der Rhinoplastik fliegen?" },
+    { type: 'p', text: "Der britische Gesundheitsdienst (NHS) und die US-Fachgesellschaft ASPS raten, nach kosmetischen Gesichtsoperationen 7 bis 10 Tage bis zum Flug zu warten, weil sowohl die Operation als auch ein langer Flug das Thromboserisiko erhöhen. Planen Sie die Rückreise also frühestens für Tag 7, wenn die Schiene entfernt ist und ich Sie untersucht habe, und wählen Sie ein umbuchbares Ticket. Hatten Sie schon eine Thrombose, nehmen Sie die Pille oder fliegen Sie lange, sagen Sie es im Gespräch; dann bitte ich Sie vielleicht, länger zu bleiben." },
+    { type: 'p', text: "Quelle: https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery-abroad/" },
     { type: 'h2', text: 'Häufig gestellte Fragen' },
     { type: 'p', text: 'Kann ich wenige Tage nach der Operation fliegen? In den ersten Tagen braucht die Nase die engmaschigste Kontrolle. Deshalb empfehle ich, die Rückreise für die Zeit zu planen, nachdem die Schienen entfernt und die abschließende Kontrolle erfolgt ist – in der Regel etwa am sechsten oder siebten Tag.' },
     { type: 'p', text: 'Brauche ich eine Begleitperson? Nein; manche Patientinnen und Patienten kommen allein. Wichtig ist, im Voraus einen klaren Plan für Unterkunft, Transport, Medikamente und Kommunikation zu haben.' },

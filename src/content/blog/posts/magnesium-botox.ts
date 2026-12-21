@@ -57,6 +57,7 @@ const post: Post = {
         { type: 'p', text: 'Botokstan önce magnezyum takviyemi kesmeli miyim? Yalnızca botoks için magnezyumu rutin olarak bırakmayı destekleyen bir klinik öneri yok. Kullandığınız ilaç ve takviyeleri uygulama öncesinde hekiminize söylemeniz yeterli.' },
         { type: 'p', text: 'Magnezyum botoksun etkisini uzatır mı? Bunu söyleyebilecek klinik veri de yok. Ağızdan alınan magnezyumun botoksun etkinliğini ya da süresini değiştirdiği gösterilmedi.' },
         { type: 'p', text: 'Botoksum beklediğimden erken geçti; sebebi takviyeler olabilir mi? Etki süresi; uygulama bölgesine, doza, enjeksiyon tekniğine ve kişisel yanıta göre değişir. Kısa sürmesini yalnızca bir vitamin ya da mineral takviyesine bağlamak doğru değil.' },
+        { type: 'p', text: "Magnezyum dolgunun etkisini azaltır mı? Bunu gösteren bir çalışma bilmiyorum. Hyalüronik asit dolgu kas ve sinir üzerinden çalışmaz, bu yüzden botoks için konuşulan mekanizma dolgu için geçerli değildir. Kullandığınız takviyeleri yine de söyleyin; bazıları morarmayı artırabilir." },
         { type: 'h2', text: 'Bilimsel kaynaklar' },
         {
           type: 'ul',
@@ -109,6 +110,7 @@ const post: Post = {
         { type: 'p', text: 'Should I stop my magnesium supplement before Botox? There is no clinical recommendation supporting routinely stopping magnesium just for Botox. It is enough to tell your doctor about the medication and supplements you take before the treatment.' },
         { type: 'p', text: 'Does magnesium make Botox last longer? There are no clinical data to say that either. It has not been shown that oral magnesium changes the effectiveness or duration of Botox.' },
         { type: 'p', text: 'My Botox wore off sooner than I expected – could supplements be the reason? How long it lasts depends on the area treated, the dose, the injection technique and your individual response. It is not right to blame a shorter effect solely on a vitamin or mineral supplement.' },
+        { type: 'p', text: "Does magnesium affect fillers? I know of no study showing that it does. Hyaluronic acid filler does not act through muscles and nerves, so the mechanism discussed for Botox does not apply. Still, mention every supplement you take, because some can increase bruising." },
         { type: 'h2', text: 'Scientific references' },
         {
           type: 'ul',

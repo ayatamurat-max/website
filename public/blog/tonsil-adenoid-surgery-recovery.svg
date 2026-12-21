@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#112240"/><stop offset="1" stop-color="#0A192F"/></linearGradient>
+    <radialGradient id="glow" cx="900" cy="400" r="620" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E5A93C" stop-opacity="0.10"/><stop offset="1" stop-color="#E5A93C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="220" cy="820" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00B4D8" stop-opacity="0.10"/><stop offset="1" stop-color="#00B4D8" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.06"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <rect width="1600" height="900" fill="url(#glow2)"/>
+  <circle cx="800" cy="450" r="300" fill="none" fill-opacity="1" stroke="#E5A93C" stroke-opacity="0.35" stroke-width="1.5"/><circle cx="800" cy="450" r="352" fill="none" fill-opacity="1" stroke="#E5A93C" stroke-opacity="0.13" stroke-width="1.5"/><path d="M520 440 C560 250 1040 250 1080 440 C1090 610 960 700 800 700 C640 700 510 610 520 440 Z" fill="none" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M590 430 C640 340 750 330 790 400 C794 440 806 440 810 400 C850 330 960 340 1010 430" fill="none" stroke="#E5A93C" stroke-opacity="1" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><ellipse cx="640" cy="500" rx="42" ry="66" transform="rotate(12 640 500)" fill="#00B4D8" fill-opacity=".16" stroke="#00B4D8" stroke-width="3.4"/><ellipse cx="960" cy="500" rx="42" ry="66" transform="rotate(-12 960 500)" fill="#00B4D8" fill-opacity=".16" stroke="#00B4D8" stroke-width="3.4"/><path d="M660 640 C700 560 900 560 940 640" fill="none" stroke="#E5A93C" stroke-opacity="0.8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /><path d="M800 590 L800 660" fill="none" stroke="#E5A93C" stroke-opacity="0.4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

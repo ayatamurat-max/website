@@ -3,12 +3,15 @@ import { routing } from '@/i18n/routing';
 import { SITE_URL } from '@/i18n/metadata';
 import { posts, availableLocales } from '@/content/blog';
 import { CONSENT_SLUGS, consentLocales } from '@/content/consent';
+import { TOOL_SLUGS, toolAllowed } from '@/content/tools/types';
 import { reviewsAllowed } from '@/content/reviews';
 
 // Google'a sitedeki tüm sayfaları bildirir: /sitemap.xml
+export const revalidate = 3600; // ileri tarihli yazılar günü gelince eklensin
+
 const PAGES = [
   '', '/hakkimda', '/international-patients', '/rinoplasti', '/septoplasti', '/kepce-kulak',
-  '/goz-kapagi-estetigi', '/boyun-gidi-estetigi', '/cerrahi-islemler', '/medikal-islemler',
+  '/goz-kapagi-estetigi', '/boyun-gidi-estetigi', '/temporal-lift', '/cerrahi-islemler', '/medikal-islemler',
   '/botoks', '/dermal-dolgu', '/mezoterapi-prp', '/ameliyatsiz-yuz-genclestirme',
   '/blog', '/iletisim', '/gizlilik-politikasi', '/belgeler', '/belgeler/onam-formlari',
 ];
@@ -24,6 +27,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of routing.locales) {
       entries.push({ url: url(locale, path), alternates: { languages } });
     }
+  }
+
+  for (const path of ['/araclar', ...TOOL_SLUGS.map((s) => `/araclar/${s}`)]) {
+    const locales = routing.locales.filter((l) => path === '/araclar' || toolAllowed(path.slice(9), l));
+    const languages = Object.fromEntries(locales.map((l) => [l, url(l, path)]));
+    for (const locale of locales) entries.push({ url: url(locale, path), alternates: { languages } });
   }
 
   for (const post of posts) {

@@ -67,6 +67,7 @@ const post: Post = {
         { type: 'h2', text: 'Tedavi gerekir mi?' },
         { type: 'p', text: 'Nazal siklusun kendisi bir hastalık değil, tedavi gerektirmez. Tedavi, tıkanıklığın altında yatan bir neden varsa ona yönelik planlanır: alerjide uygun ilaçlar ve sprey tedavileri, yapısal bir sorunda septoplasti ya da konka küçültme gibi seçenekler gündeme gelebilir.' },
         { type: 'p', text: 'Burada bir uyarı eklemek isterim: Tıkanıklığı açmak için eczaneden alınan dekonjestan (burun açıcı) spreylerin uzun süre kullanılması, zamanla burnun bu spreylere bağımlı hale gelmesine ve tıkanıklığın artmasına yol açabilir.' },
+        { type: 'p', text: "Tıkanıklık hep aynı taraftaysa ve aylardır sürüyorsa bunun nedeni çoğu zaman nazal siklus değil, [septum eğriliğidir](/blog/does-a-deviated-septum-need-surgery). Eğrilik nefesinizi gerçekten bozuyorsa [septoplasti](/septoplasti) ile burun içinden düzeltilebilir. Hangi düzene uyduğunuzu [kısa testle](/araclar/nefes-testi) görebilirsiniz." },
         { type: 'h2', text: 'Sık sorulan sorular' },
         { type: 'p', text: 'Bir taraf tıkanınca diğer tarafa yatmak işe yarar mı? Çoğu zaman evet. Yan yattığınızda altta kalan taraf daha çok tıkanma eğiliminde olduğu için, tıkalı tarafı üste getirmek rahatlatabilir.' },
         { type: 'p', text: 'Çocuklarda da nazal siklus olur mu? Evet, çocuklarda da görülür. Ama çocukta sürekli tek taraflı tıkanıklık ve akıntı varsa, burna kaçmış bir yabancı cisim gibi nedenler açısından muayene edilmesi gerekir.' },
@@ -74,9 +75,8 @@ const post: Post = {
       ],
     },
     en: {
-      title: 'Why does one side of my nose get blocked, then the other? The nasal cycle',
-      description:
-        'One nostril being more blocked for a few hours is not always a disease. What is the nasal cycle, why does it happen and when should another cause be suspected?',
+      title: "Why Is One Nostril Always Blocked? An ENT Surgeon Explains",
+      description: "Nasal cycle, deviated septum or something else? Why one side of the nose blocks, why it switches sides and when it needs treatment.",
       readMinutes: 4,
       body: [
         { type: 'p', text: 'One of your nostrils being more blocked for a few hours is not always a sign of disease. It has a name: the nasal cycle, the natural rhythm of the nose.' },
@@ -124,6 +124,7 @@ const post: Post = {
         { type: 'h2', text: 'Is treatment needed?' },
         { type: 'p', text: 'The nasal cycle itself is not a disease and does not need treatment. Treatment is planned for any underlying cause of the blockage: suitable medication and nasal sprays for allergy, or options such as septoplasty or turbinate reduction for a structural problem.' },
         { type: 'p', text: 'I would like to add a warning here: long-term use of over-the-counter decongestant sprays to clear a blocked nose can, over time, make the nose dependent on them and make the blockage worse.' },
+        { type: 'p', text: "If the same side has been blocked for months, the cause is usually not the nasal cycle but a [deviated septum](/blog/does-a-deviated-septum-need-surgery). If it really affects your breathing, it can be corrected from inside the nose with [septoplasty](/septoplasti). A [short questionnaire](/araclar/nefes-testi) shows which pattern fits you." },
         { type: 'h2', text: 'Frequently asked questions' },
         { type: 'p', text: 'Does lying on the other side help when one side is blocked? Often, yes. Because the lower side tends to block more when you lie on your side, turning so that the blocked side is on top can bring relief.' },
         { type: 'p', text: 'Do children have a nasal cycle too? Yes. But if a child has constant one-sided blockage and discharge, they should be examined for causes such as a foreign object in the nose.' },

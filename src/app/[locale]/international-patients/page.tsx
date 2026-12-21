@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
@@ -16,7 +18,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildMetadata(locale, 'inter', '/international-patients');
 }
 
-export default function InternationalPatients() {
+export default function InternationalPatients({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   const t = useTranslations('International');
   const tRhino = useTranslations('Rhinoplasty');
   const locale = useLocale();

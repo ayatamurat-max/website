@@ -22,9 +22,16 @@ import CookieConsent from '../components/CookieConsent';
 import JsonLd from '../components/JsonLd';
 import { physicianJsonLd } from '@/lib/schema';
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages } from 'next-intl/server';
+import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { locales } from '@/i18n/config';
+
+// Sayfalar önceden hazırlanır ve saatte bir yenilenir; ileri tarihli blog yazıları böylece günü gelince açılır.
+export const revalidate = 3600;
+
+export function generateStaticParams() {
+  return locales.map((locale) => ({ locale }));
+}
 
 export default async function RootLayout({
   children,
@@ -40,6 +47,8 @@ export default async function RootLayout({
   if (!locales.includes(locale as any)) {
     notFound();
   }
+
+  setRequestLocale(locale);
 
   // Providing all messages to the client
   // side is the easiest way to get started

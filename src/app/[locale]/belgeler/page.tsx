@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { buildMetadata } from '@/i18n/metadata';
 import { Link } from '@/i18n/navigation';
 import { consentList } from '@/content/consent';
@@ -28,6 +28,7 @@ const ShieldIcon = () => (
 /** Belgeler bölümü: yeni belge türleri buraya kart olarak eklenir */
 export default async function DocumentsPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: 'Documents' });
   const count = consentList(locale).length;
 

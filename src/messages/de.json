@@ -13,7 +13,8 @@
     "blog": "Blog",
     "documents": "Dokumente",
     "consentForms": "Aufklärungsbögen",
-    "reviews": "Patientenbewertungen"
+    "reviews": "Patientenbewertungen",
+    "tools": "Hilfsmittel"
   },
   "Footer": {
     "description": "Facharzt für Hals-Nasen-Ohrenheilkunde und Kopf-Hals-Chirurgie. Moderne, evidenzbasierte Lösungen für Ästhetik und Gesundheit.",
@@ -207,7 +208,9 @@
     "consentTitle": "Aufklärungs- und Einwilligungsbögen | Op. Dr. Murat Ayata",
     "consentDesc": "Aufklärungsbögen für Rhinoplastik, Septumplastik, Otoplastik, Lidstraffung, Botox, Filler und weitere Eingriffe. Vor dem Eingriff lesen, als PDF herunterladen und drucken.",
     "consentFormTitle": "{title}: Aufklärungsbogen | Op. Dr. Murat Ayata",
-    "consentFormDesc": "{title}: Ablauf des Eingriffs, erwarteter Nutzen, Alternativen, Heilungsverlauf und mögliche Risiken. Vor dem Eingriff lesen, als PDF herunterladen und drucken."
+    "consentFormDesc": "{title}: Ablauf des Eingriffs, erwarteter Nutzen, Alternativen, Heilungsverlauf und mögliche Risiken. Vor dem Eingriff lesen, als PDF herunterladen und drucken.",
+    "temporalLiftTitle": "Temporal Lift in der Türkei | Schläfenlift | Op. Dr. Murat Ayata",
+    "temporalLiftDesc": "Was ist ein Temporal Lift, für wen eignet es sich, bleibt eine Narbe? Ablauf, Heilung und Risiken des seitlichen Brauenlifts über Schnitte im Haar."
   },
   "Rhinoplasty": {
     "tag": "Rhinoplastik",
@@ -359,7 +362,8 @@
     "relatedTitle": "Verwandte Behandlungen",
     "learnMore": "Mehr erfahren →",
     "finalTitle": "Sprechen wir über Ihre Ziele",
-    "finalDesc": "Buchen Sie eine Online-Videoberatung, um Ihr Anliegen zu besprechen und einen persönlichen Plan zu erhalten."
+    "finalDesc": "Buchen Sie eine Online-Videoberatung, um Ihr Anliegen zu besprechen und einen persönlichen Plan zu erhalten.",
+    "postsTitle": "Artikel zu diesem Thema"
   },
   "Procedures": {
     "septoplasty": {
@@ -711,6 +715,51 @@
       "f4A": "Bei frühen Alterungszeichen kann es eine gute Option sein; bei stärkerer Erschlaffung liefert eine Operation oft bessere Ergebnisse.",
       "f5Q": "Ich reise aus dem Ausland an. Wie lange sollte ich bleiben?",
       "f5A": "Eine Übernachtung ist nicht nötig. Sie können am Tag der Behandlung nach Hause reisen."
+    },
+    "temporalLift": {
+      "tag": "Temporal Lift",
+      "title": "Anheben der äußeren Braue durch den Haaransatz.",
+      "intro": "Mit den Jahren sinken zuerst das äußere Brauenende und der äußere Augenwinkel ab. So wirkt man müde, auch wenn man ausgeruht ist. Beim Temporal Lift wird dieser Bereich über Schnitte, die im Schläfenhaar verborgen sind, nach oben und hinten gehoben.",
+      "waMessage": "Guten Tag, ich möchte eine Online-Videosprechstunde zum Temporal Lift vereinbaren.",
+      "fact1Label": "Narkose",
+      "fact1Value": "Vollnarkose",
+      "fact2Label": "Dauer",
+      "fact2Value": "1 – 2 Stunden",
+      "fact3Label": "Klinikaufenthalt",
+      "fact3Value": "1 Nacht",
+      "fact4Label": "Klammern / Fäden",
+      "fact4Value": "Entfernung an Tag 7 – 14",
+      "whatTitle": "Was ist ein Temporal Lift?",
+      "whatDesc": "Das Temporal Lift (Schläfenlift, seitliches Brauenlift) hebt den äußeren Teil der Augenbraue und den Augenwinkel an. Den inneren Teil der Braue, die gesamte Stirn oder überschüssige Lidhaut korrigiert es allein nicht; bei Bedarf wird es mit einer Lidstraffung kombiniert.",
+      "who1": "Tief stehendes äußeres Brauenende",
+      "who2": "Müder oder trauriger Ausdruck am Augenwinkel",
+      "who3": "Schweregefühl am äußeren Oberlid",
+      "who4": "Brauenlift mit Botulinumtoxin reicht nicht aus",
+      "approachTitle": "Ausgeruht, nicht überrascht",
+      "a1Title": "Zuerst die richtige Diagnose",
+      "a1Desc": "Liegt es an der Braue, am Lid oder an beidem? Ein Lifting an der falschen Stelle hilft nicht.",
+      "a2Title": "Maßvolles Anheben",
+      "a2Desc": "Ziel ist eine Braue nahe ihrer früheren Position, kein übertrieben schräges Auge.",
+      "a3Title": "Schnitte im Haar",
+      "a3Desc": "Die Schnitte liegen im Schläfenhaar, im Gesicht bleibt keine sichtbare Narbe.",
+      "j1Title": "Beratung",
+      "j1Desc": "Wir besprechen Ihr Anliegen in der Online-Videosprechstunde oder persönlich.",
+      "j2Title": "Planung",
+      "j2Desc": "Brauen und Augenwinkel werden im Sitzen und Stehen beurteilt, die Zugrichtung zeichnen wir gemeinsam an.",
+      "j3Title": "Operation",
+      "j3Desc": "In der Klinik unter Vollnarkose, mit einer Übernachtung.",
+      "j4Title": "Heilung",
+      "j4Desc": "In den ersten Wochen können die Brauen höher stehen als geplant. Das endgültige Ergebnis zeigt sich nach 3 – 6 Monaten.",
+      "f1Q": "Ist das dasselbe wie eine Lidstraffung?",
+      "f1A": "Nein. Die Lidstraffung entfernt überschüssige Lidhaut, das Temporal Lift hebt die äußere Braue und den Augenwinkel. Manche Menschen brauchen beides.",
+      "f2Q": "Bleibt eine Narbe?",
+      "f2A": "Der Schnitt liegt im Haar. Rund um den Schnitt kann vorübergehend Haar ausfallen; es wächst meist innerhalb von 2 – 4 Monaten nach.",
+      "f3Q": "Wie lange hält das Ergebnis?",
+      "f3A": "Das ist individuell, meist mehrere Jahre. Die natürliche Alterung geht weiter.",
+      "f4Q": "Wann kann ich wieder arbeiten?",
+      "f4A": "Die meisten kehren nach 5 – 7 Tagen an den Schreibtisch zurück. Mit anstrengendem Sport sollten Sie mindestens 3 – 4 Wochen warten.",
+      "f5Q": "Welche Risiken gibt es?",
+      "f5A": "Asymmetrie, Taubheit im Schnittbereich, vorübergehender Haarausfall, seltener eine vorübergehende Schwäche beim Heben der Braue oder ein Bluterguss. Alle Risiken stehen im Einwilligungsformular."
     }
   },
   "Blog": {
@@ -731,7 +780,9 @@
     "waMessage": "Hallo, ich habe Ihren Blogartikel gelesen und möchte eine Online-Videoberatung buchen.",
     "instagram": "Video auf Instagram ansehen →",
     "latest": "Neu im Blog",
-    "all": "Alle Artikel →"
+    "all": "Alle Artikel →",
+    "relatedPosts": "Ähnliche Artikel",
+    "consentLabel": "Einwilligungsformular zu diesem Eingriff"
   },
   "Documents": {
     "hubTag": "Dokumente",
@@ -766,7 +817,9 @@
     "procedureConsentTag": "Aufklärungsbogen",
     "procedureConsentTitle": "Vor dem Eingriff lesen",
     "procedureConsentDesc": "Den Aufklärungsbogen zu diesem Eingriff können Sie schon jetzt lesen, herunterladen oder ausdrucken.",
-    "riskLegend": "Die Angaben sind Näherungswerte; Ihr persönliches Risiko wird im Beratungsgespräch beurteilt."
+    "riskLegend": "Die Angaben sind Näherungswerte; Ihr persönliches Risiko wird im Beratungsgespräch beurteilt.",
+    "relatedPosts": "Artikel zu diesem Thema",
+    "aboutProcedure": "Zum Eingriff"
   },
   "Reviews": {
     "tag": "Patientenbewertungen",
@@ -814,5 +867,9 @@
     "metaDesc": "Echte Bewertungen von Patienten von Dr. Murat Ayata auf Google und Doktor Takvimi: Nasenkorrektur, Septumplastik und Gesichtsästhetik in Kırklareli, Türkei.",
     "prev": "Vorherige Bewertungen",
     "next": "Weitere Bewertungen"
+  },
+  "NotFound": {
+    "title": "Diese Seite wurde nicht gefunden",
+    "desc": "Die Adresse hat sich möglicherweise geändert oder enthält einen Tippfehler. Über die folgenden Links kommen Sie weiter."
   }
 }

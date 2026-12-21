@@ -2,11 +2,14 @@ import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
 import { primaryContact } from '@/lib/contact';
+import { lastContentDate } from '@/content/blog';
 import styles from './Footer.module.css';
 
 export default function Footer() {
   const year = new Date().getFullYear();
   const t = useTranslations('Footer');
+  // Yayımlanmış en yeni yazının ayı
+  const updated = lastContentDate().slice(0, 7).replace('-', '/');
   const tNav = useTranslations('Header');
   const tContact = useTranslations('Contact');
   const locale = useLocale();
@@ -51,6 +54,7 @@ export default function Footer() {
             <li><Link href="/blog">{tNav('blog')}</Link></li>
             {/* Hasta yorumları sayfası Türkçede yok (tanıtım mevzuatı) */}
             {locale !== 'tr' && <li><Link href="/reviews">{tNav('reviews')}</Link></li>}
+            <li><Link href="/araclar">{tNav('tools')}</Link></li>
             <li><Link href="/belgeler">{tNav('documents')}</Link></li>
             <li><Link href="/iletisim">{tNav('contact')}</Link></li>
           </ul>
@@ -74,7 +78,7 @@ export default function Footer() {
         <div className={`container ${styles.bottomContainer}`}>
           <p>&copy; {year} {tNav('title')}. {t('rights')} · <Link href="/gizlilik-politikasi" className={styles.accentLink}>{t('privacy')}</Link></p>
           <p style={{ marginTop: '0.5rem', opacity: 0.6, fontSize: '0.8rem' }}>
-            {t('lastUpdated')}: {year}/{new Date().getMonth() + 1 < 10 ? `0${new Date().getMonth() + 1}` : new Date().getMonth() + 1}
+            {t('lastUpdated')}: {updated}
           </p>
         </div>
       </div>

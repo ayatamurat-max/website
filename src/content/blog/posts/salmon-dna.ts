@@ -17,9 +17,8 @@ const post: Post = {
     fr,
     bg,
     tr: {
-      title: 'Somon DNA nedir? Cilt gençleştirmede gerçekten etkili mi?',
-      description:
-        'Yara iyileşmesinden estetik tıbba uzanan bir tedavinin hikâyesi: PDRN ve PN nedir, gerçekten somondan mı elde edilir, bilimsel çalışmalar ne söylüyor, güvenli mi ve kremler aynı etkiyi gösterir mi?',
+      title: "Somon DNA Nedir, İşe Yarar mı, Kaç Seans Gerekir?",
+      description: "Somon DNA (PDRN) uygulaması ciltte gerçekten etkili mi, kaç seans gerekir, sonuç için ne beklenmeli? KBB uzmanı bilimsel kanıtları ve sınırlarını anlatıyor.",
       readMinutes: 10,
       body: [
         { type: 'p', text: 'Son yıllarda estetik tıbbın en çok konuşulan uygulamalarından biri Somon DNA. Cildi yenilediği, kolajen üretimini artırdığı, kırışıklıkları azalttığı, göz altlarını gençleştirdiği ve hatta cildi hücresel düzeyde onardığı söyleniyor.' },

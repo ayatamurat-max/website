@@ -13,7 +13,8 @@
     "blog": "Blog",
     "documents": "Documents",
     "consentForms": "Formulaires de consentement",
-    "reviews": "Avis des patients"
+    "reviews": "Avis des patients",
+    "tools": "Outils"
   },
   "Footer": {
     "description": "Spécialiste en Oto-Rhino-Laryngologie et Chirurgie Cervico-Faciale. Solutions modernes et fondées sur des preuves pour l'esthétique et la santé.",
@@ -207,7 +208,9 @@
     "consentTitle": "Formulaires de consentement éclairé | Op. Dr. Murat Ayata",
     "consentDesc": "Formulaires de consentement éclairé pour rhinoplastie, septoplastie, otoplastie, blépharoplastie, botox, fillers et autres interventions. À lire avant l’intervention, à télécharger en PDF et à imprimer.",
     "consentFormTitle": "{title} : formulaire de consentement | Op. Dr. Murat Ayata",
-    "consentFormDesc": "{title} : déroulement de l’intervention, bénéfices attendus, alternatives, convalescence et risques possibles. À lire avant l’intervention, à télécharger en PDF et à imprimer."
+    "consentFormDesc": "{title} : déroulement de l’intervention, bénéfices attendus, alternatives, convalescence et risques possibles. À lire avant l’intervention, à télécharger en PDF et à imprimer.",
+    "temporalLiftTitle": "Lifting temporal en Turquie | Queue du sourcil | Dr Murat Ayata",
+    "temporalLiftDesc": "Qu’est-ce que le lifting temporal, à qui convient-il, laisse-t-il une cicatrice ? Déroulement, récupération et risques."
   },
   "Rhinoplasty": {
     "tag": "Rhinoplastie",
@@ -359,7 +362,8 @@
     "relatedTitle": "Interventions associées",
     "learnMore": "En savoir plus →",
     "finalTitle": "Parlons de vos objectifs",
-    "finalDesc": "Réservez une consultation vidéo en ligne pour parler de vos attentes et recevoir un plan personnalisé."
+    "finalDesc": "Réservez une consultation vidéo en ligne pour parler de vos attentes et recevoir un plan personnalisé.",
+    "postsTitle": "Articles sur ce sujet"
   },
   "Procedures": {
     "septoplasty": {
@@ -711,6 +715,51 @@
       "f4A": "Pour les premiers signes de l’âge, cela peut être une bonne option ; pour un relâchement plus marqué, la chirurgie donne souvent de meilleurs résultats.",
       "f5Q": "Je viens de l’étranger. Combien de temps dois-je rester ?",
       "f5A": "Aucune nuit sur place n’est nécessaire. Vous pouvez rentrer le jour même du soin."
+    },
+    "temporalLift": {
+      "tag": "Lifting temporal",
+      "title": "Relever la queue du sourcil par une incision dans les cheveux.",
+      "intro": "Avec l’âge, la queue du sourcil et le coin externe de l’œil descendent en premier : on paraît fatigué même reposé. Le lifting temporal remonte cette zone vers le haut et l’arrière par des incisions cachées dans les cheveux des tempes.",
+      "waMessage": "Bonjour, je souhaite prendre rendez-vous pour une consultation vidéo au sujet d’un lifting temporal.",
+      "fact1Label": "Anesthésie",
+      "fact1Value": "Générale",
+      "fact2Label": "Durée",
+      "fact2Value": "1 à 2 heures",
+      "fact3Label": "Hospitalisation",
+      "fact3Value": "1 nuit",
+      "fact4Label": "Agrafes / fils",
+      "fact4Value": "Retrait entre J7 et J14",
+      "whatTitle": "Qu’est-ce que le lifting temporal ?",
+      "whatDesc": "Le lifting temporal relève la partie externe du sourcil et le coin de l’œil. Seul, il ne corrige ni la tête du sourcil, ni l’ensemble du front, ni l’excès de peau des paupières ; au besoin, il est associé à une chirurgie des paupières.",
+      "who1": "Queue du sourcil basse",
+      "who2": "Regard fatigué ou triste au coin de l’œil",
+      "who3": "Lourdeur sur la partie externe de la paupière supérieure",
+      "who4": "Effet insuffisant de la toxine botulique sur le sourcil",
+      "approachTitle": "Un regard reposé, pas étonné",
+      "a1Title": "D’abord le bon diagnostic",
+      "a1Desc": "Le problème vient-il du sourcil, de la paupière ou des deux ? Tendre la mauvaise zone ne sert à rien.",
+      "a2Title": "Une correction mesurée",
+      "a2Desc": "Le but est un sourcil proche de sa position d’avant, pas un œil trop étiré.",
+      "a3Title": "Des incisions dans les cheveux",
+      "a3Desc": "Elles se trouvent dans les cheveux des tempes : aucune cicatrice visible sur le visage.",
+      "j1Title": "Consultation",
+      "j1Desc": "Nous parlons de votre demande en vidéo ou au cabinet.",
+      "j2Title": "Planification",
+      "j2Desc": "Les sourcils et le coin des yeux sont évalués assis et debout ; nous dessinons ensemble la direction du lifting.",
+      "j3Title": "Intervention",
+      "j3Desc": "À l’hôpital, sous anesthésie générale, avec une nuit sur place.",
+      "j4Title": "Récupération",
+      "j4Desc": "Les sourcils peuvent sembler trop hauts les premières semaines. Le résultat définitif s’installe en 3 à 6 mois.",
+      "f1Q": "Est-ce la même chose qu’une blépharoplastie ?",
+      "f1A": "Non. La blépharoplastie retire l’excès de peau de la paupière ; le lifting temporal relève la queue du sourcil et le coin de l’œil. Certaines personnes ont besoin des deux.",
+      "f2Q": "Y aura-t-il une cicatrice ?",
+      "f2A": "L’incision est dans les cheveux. Une chute temporaire de cheveux autour est possible ; ils repoussent en général en 2 à 4 mois.",
+      "f3Q": "Combien de temps dure le résultat ?",
+      "f3A": "Cela varie, en général plusieurs années. Le vieillissement naturel continue.",
+      "f4Q": "Quand reprendre le travail ?",
+      "f4A": "La plupart des personnes reprennent un travail de bureau en 5 à 7 jours. Le sport intense attend au moins 3 à 4 semaines.",
+      "f5Q": "Quels sont les risques ?",
+      "f5A": "Asymétrie, engourdissement autour de l’incision, chute temporaire de cheveux et, plus rarement, faiblesse temporaire pour lever le sourcil ou hématome. La liste complète figure dans le formulaire de consentement."
     }
   },
   "Blog": {
@@ -731,7 +780,9 @@
     "waMessage": "Bonjour, j’ai lu votre article de blog et je souhaite réserver une consultation vidéo en ligne.",
     "instagram": "Voir la vidéo sur Instagram →",
     "latest": "Derniers articles du blog",
-    "all": "Tous les articles →"
+    "all": "Tous les articles →",
+    "relatedPosts": "Articles liés",
+    "consentLabel": "Formulaire de consentement de cette intervention"
   },
   "Documents": {
     "hubTag": "Documents",
@@ -766,7 +817,9 @@
     "procedureConsentTag": "Consentement",
     "procedureConsentTitle": "À lire avant l’intervention",
     "procedureConsentDesc": "Vous pouvez dès maintenant lire, télécharger ou imprimer le formulaire de consentement éclairé de cette intervention.",
-    "riskLegend": "Les fréquences sont approximatives ; votre risque personnel est évalué lors de la consultation."
+    "riskLegend": "Les fréquences sont approximatives ; votre risque personnel est évalué lors de la consultation.",
+    "relatedPosts": "Articles sur ce sujet",
+    "aboutProcedure": "À propos de l’intervention"
   },
   "Reviews": {
     "tag": "Avis des patients",
@@ -814,5 +867,9 @@
     "metaDesc": "Avis réels des patients du Dr Murat Ayata sur Google et Doktor Takvimi : rhinoplastie, septoplastie et esthétique du visage à Kırklareli, Turquie.",
     "prev": "Avis précédents",
     "next": "Avis suivants"
+  },
+  "NotFound": {
+    "title": "Cette page est introuvable",
+    "desc": "L’adresse a peut-être changé ou contient une erreur. Vous pouvez continuer avec les liens ci-dessous."
   }
 }

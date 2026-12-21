@@ -66,6 +66,8 @@ const post: Post = {
           type: 'p',
           text: 'Eğrilik gerçekten şikâyetlerinizin nedeniyse septoplasti ile burun içinden, dışarıda iz bırakmadan düzeltilebilir. Ameliyat genel anestezi altında yaklaşık bir saat sürer ve günübirliktir. Burun şeklinde de değişiklik istiyorsanız rinoplastiyle aynı ameliyatta planlanabilir.',
         },
+        { type: 'h2', text: "Septoplasti burnun şeklini değiştirir mi?" },
+        { type: 'p', text: "Septoplastinin amacı şekil değil, nefestir ve dış görünümde belirgin bir değişiklik beklenmez. Nadiren, desteği zayıf burunlarda sırtta hafif çökme ya da uçta düşme olabilir. Eğrilik dışarıdan da görünüyorsa yalnızca septoplasti onu düzeltmez; o zaman şekil ve nefesin birlikte ele alındığı septorinoplasti konuşulur. Farkı [bu yazıda](/blog/septoplasty-vs-rhinoplasty) anlattım." },
       ],
     },
     en: {
@@ -110,6 +112,8 @@ const post: Post = {
           type: 'p',
           text: 'When the deviation really is the cause of your symptoms, septoplasty corrects it through the nostrils, with no visible scars. In my practice it takes about one hour under general anaesthesia as a day-case procedure, and it can be combined with rhinoplasty if you would also like a change in shape.',
         },
+        { type: 'h2', text: "Does septoplasty change the shape of the nose?" },
+        { type: 'p', text: "Septoplasty is done for breathing, not for shape, and no obvious change on the outside is expected. Rarely, in a nose with weak support, the bridge can dip slightly or the tip can drop. If the nose is also crooked on the outside, septoplasty alone will not correct it; then we discuss septorhinoplasty, which treats shape and breathing together. The difference is explained [in this article](/blog/septoplasty-vs-rhinoplasty)." },
       ],
     },
   },

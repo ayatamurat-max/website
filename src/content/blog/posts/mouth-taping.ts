@@ -17,9 +17,8 @@ const post: Post = {
     fr,
     bg,
     tr: {
-      title: 'Gece ağzı bantlamak: Burundan nefes almanın kısa yolu mu?',
-      description:
-        'Gece ağzı bantlamak son zamanlarda popüler. Ama burundan rahat nefes alamıyorsanız önce bunun nedenine bakmak gerekiyor. Bilimsel veriler ne söylüyor, kimler için riskli olabilir?',
+      title: "Uyurken Ağız Bantlamak Zararlı mı? KBB Uzmanı Yanıtlıyor",
+      description: "Ağız bandı ile uyumak kime yarar, kime zarar verir? Burnu tıkalı olanlar için neden riskli olabilir, KBB uzmanı anlatıyor.",
       readMinutes: 4,
       body: [
         { type: 'p', text: 'Gece ağzını bantlamak son zamanlarda bayağı popüler. Sosyal medyada "mouth taping" adıyla paylaşılan bu uygulamanın mantığı şu: ağız bir bantla kapatılınca kişi uykuda burundan nefes almaya mecbur kalacak ve daha iyi uyuyacak.' },

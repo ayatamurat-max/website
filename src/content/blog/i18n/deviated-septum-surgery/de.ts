@@ -42,6 +42,8 @@ const t: PostTranslation = {
       type: 'p',
       text: 'Wenn die Verkrümmung tatsächlich die Ursache Ihrer Beschwerden ist, korrigiert die Septumplastik sie durch die Nasenlöcher, ohne sichtbare Narben. In meiner Praxis dauert der Eingriff in Vollnarkose etwa eine Stunde und erfolgt ambulant; er kann mit einer Rhinoplastik kombiniert werden, wenn Sie sich auch eine Veränderung der Form wünschen.',
     },
+    { type: 'h2', text: "Verändert eine Septumplastik die Nasenform?" },
+    { type: 'p', text: "Die Septumplastik dient der Atmung, nicht der Form; äußerlich ist keine deutliche Veränderung zu erwarten. Selten kann bei schwacher Stütze der Nasenrücken leicht einsinken oder die Spitze absinken. Ist die Nase auch außen schief, korrigiert die Septumplastik das allein nicht; dann sprechen wir über eine Septorhinoplastik, die Form und Atmung zusammen behandelt. Den Unterschied erkläre ich [in diesem Artikel](/blog/septoplasty-vs-rhinoplasty)." },
   ],
 };
 

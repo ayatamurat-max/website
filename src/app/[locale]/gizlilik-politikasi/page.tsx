@@ -1,3 +1,4 @@
+import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { buildMetadata } from '@/i18n/metadata';
 import { CLINIC } from '@/lib/clinic';
@@ -184,5 +185,6 @@ function English() {
 
 export default async function PrivacyPolicy({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   return <div className="container">{locale === 'tr' ? <Turkish /> : <English />}</div>;
 }

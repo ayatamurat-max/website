@@ -41,6 +41,7 @@ const t: PostTranslation = {
     { type: 'p', text: 'Sollte ich mein Magnesiumpräparat vor der Botox-Behandlung absetzen? Es gibt keine klinische Empfehlung, die ein routinemäßiges Absetzen von Magnesium nur wegen Botox befürwortet. Es genügt, Ihren Arzt vor der Behandlung über die Medikamente und Nahrungsergänzungsmittel zu informieren, die Sie einnehmen.' },
     { type: 'p', text: 'Lässt Magnesium Botox länger wirken? Auch dafür gibt es keine klinischen Daten. Es wurde nicht gezeigt, dass oral eingenommenes Magnesium die Wirksamkeit oder Wirkdauer von Botox verändert.' },
     { type: 'p', text: 'Mein Botox hat früher nachgelassen als erwartet – könnten Nahrungsergänzungsmittel der Grund sein? Wie lange die Wirkung anhält, hängt vom behandelten Bereich, der Dosis, der Injektionstechnik und Ihrer individuellen Reaktion ab. Es ist nicht richtig, eine kürzere Wirkung allein einem Vitamin- oder Mineralstoffpräparat zuzuschreiben.' },
+    { type: 'p', text: "Beeinflusst Magnesium Filler? Mir ist keine Studie bekannt, die das zeigt. Hyaluronsäure-Filler wirken nicht über Muskeln und Nerven, der bei Botox diskutierte Mechanismus gilt hier also nicht. Nennen Sie trotzdem alle Präparate, denn manche können Blutergüsse begünstigen." },
     { type: 'h2', text: 'Wissenschaftliche Quellen' },
     {
       type: 'ul',

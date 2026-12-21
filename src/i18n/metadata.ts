@@ -4,6 +4,12 @@ import { routing } from './routing';
 
 export const SITE_URL = 'https://www.muratayata.com';
 
+/** Google sonuçlarında kesilmesin diye uzun başlıklarda sondaki isim bölümü atılır */
+export function fitTitle(title: string, max = 65): string {
+  const i = title.lastIndexOf(' | ');
+  return title.length > max && i > 0 ? title.slice(0, i) : title;
+}
+
 export type MetaPage = string; // Meta.<page>Title ve Meta.<page>Desc anahtarları
 
 function localizedPath(locale: string, path: string) {
@@ -17,14 +23,16 @@ function localizedPath(locale: string, path: string) {
  */
 export async function buildMetadata(locale: string, page: MetaPage, path: string): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'Meta' });
-  const title = t(`${page}Title`);
+  // Ana sayfada isim başta olduğu için kısaltılmaz
+  const title = page === 'home' ? t('homeTitle') : fitTitle(t(`${page}Title`));
   const description = t(`${page}Desc`);
 
   const languages: Record<string, string> = {};
   for (const l of routing.locales) {
     languages[l] = localizedPath(l, path);
   }
-  languages['x-default'] = localizedPath(routing.defaultLocale, path);
+  // Dili desteklenmeyen ziyaretçiye İngilizce önerilir
+  languages['x-default'] = localizedPath('en', path);
 
   return {
     title,

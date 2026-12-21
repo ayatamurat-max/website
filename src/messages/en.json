@@ -13,7 +13,8 @@
     "blog": "Blog",
     "documents": "Documents",
     "consentForms": "Consent Forms",
-    "reviews": "Patient reviews"
+    "reviews": "Patient reviews",
+    "tools": "Tools"
   },
   "Footer": {
     "description": "Otolaryngology & Head and Neck Surgeon. Modern, evidence-based solutions for aesthetics and health.",
@@ -207,7 +208,9 @@
     "consentTitle": "Informed Consent Forms | Murat Ayata, MD",
     "consentDesc": "Informed consent forms for rhinoplasty, septoplasty, otoplasty, eyelid surgery, botox, fillers and more. Read them before your procedure, download as PDF and print.",
     "consentFormTitle": "{title} Consent Form | Murat Ayata, MD",
-    "consentFormDesc": "{title}: how the procedure is done, expected benefits, alternatives, recovery and possible risks. Read before your procedure, download as PDF and print."
+    "consentFormDesc": "{title}: how the procedure is done, expected benefits, alternatives, recovery and possible risks. Read before your procedure, download as PDF and print.",
+    "temporalLiftTitle": "Temporal Lift in Türkiye | Lateral Brow Lift | Murat Ayata, MD",
+    "temporalLiftDesc": "What is a temporal lift, who is it for and does it leave a scar? How the outer brow and eye corner are lifted through the hair, recovery and risks."
   },
   "Rhinoplasty": {
     "tag": "Rhinoplasty",
@@ -359,7 +362,8 @@
     "relatedTitle": "Related procedures",
     "learnMore": "Learn more →",
     "finalTitle": "Let’s talk about your goals",
-    "finalDesc": "Book an online video consultation to discuss your concerns and receive a personal plan."
+    "finalDesc": "Book an online video consultation to discuss your concerns and receive a personal plan.",
+    "postsTitle": "Articles on this topic"
   },
   "Procedures": {
     "septoplasty": {
@@ -711,6 +715,51 @@
       "f4A": "For early signs of ageing it can be a good option; for more advanced sagging, surgery may give better results.",
       "f5Q": "I am travelling from abroad. How long should I stay?",
       "f5A": "No overnight stay is needed. You can travel home on the same day as the application."
+    },
+    "temporalLift": {
+      "tag": "Temporal Lift",
+      "title": "Lifting the outer brow through the hairline.",
+      "intro": "With age, the outer end of the eyebrow and the outer corner of the eye descend first, so you can look tired even when you are rested. A temporal lift moves this area up and back through incisions hidden in the hair of the temples.",
+      "waMessage": "Hello, I would like to book an online video consultation about a temporal lift.",
+      "fact1Label": "Anaesthesia",
+      "fact1Value": "General",
+      "fact2Label": "Duration",
+      "fact2Value": "1 – 2 hours",
+      "fact3Label": "Hospital stay",
+      "fact3Value": "1 night",
+      "fact4Label": "Clips / stitches",
+      "fact4Value": "Removed on days 7 – 14",
+      "whatTitle": "What is a temporal lift?",
+      "whatDesc": "A temporal lift, or lateral brow lift, is an operation that raises the outer part of the eyebrow and the corner of the eye. On its own it does not correct the inner brow, the whole forehead or excess eyelid skin; when needed it is planned together with eyelid surgery.",
+      "who1": "A low outer end of the eyebrow",
+      "who2": "A tired or sad look at the corner of the eye",
+      "who3": "Heaviness over the outer upper eyelid",
+      "who4": "A brow lift with botulinum toxin that is not enough",
+      "approachTitle": "A rested look, not a surprised one",
+      "a1Title": "The right diagnosis first",
+      "a1Desc": "Is the problem the brow, the eyelid or both? Lifting the wrong area does not help.",
+      "a2Title": "A measured lift",
+      "a2Desc": "The goal is a brow close to where it used to be, not an overly slanted eye.",
+      "a3Title": "Incisions in the hair",
+      "a3Desc": "The incisions lie within the hair of the temples, so no scar shows on the face.",
+      "j1Title": "Consultation",
+      "j1Desc": "We discuss your concerns in an online video call or in person.",
+      "j2Title": "Planning",
+      "j2Desc": "Your brows and eye corners are assessed sitting and standing, and we mark the direction of the lift together.",
+      "j3Title": "Surgery",
+      "j3Desc": "Performed in hospital under general anaesthesia, with one night’s stay.",
+      "j4Title": "Recovery",
+      "j4Desc": "The brows may sit higher than planned for the first weeks. The final look settles within 3 – 6 months.",
+      "f1Q": "Is a temporal lift the same as eyelid surgery?",
+      "f1A": "No. Eyelid surgery removes excess eyelid skin; a temporal lift raises the outer brow and eye corner. Some people need both.",
+      "f2Q": "Will there be a scar?",
+      "f2A": "The incision is within the hair. Temporary hair shedding around it is possible, and the hair usually grows back within 2 – 4 months.",
+      "f3Q": "How long does the result last?",
+      "f3A": "It varies, but usually several years. Natural ageing continues.",
+      "f4Q": "When can I go back to work?",
+      "f4A": "Most people return to desk work within 5 – 7 days. Strenuous exercise should wait at least 3 – 4 weeks.",
+      "f5Q": "What are the risks?",
+      "f5A": "Asymmetry, numbness around the incision, temporary hair shedding and, less often, temporary weakness in raising the brow or a collection of blood. The consent form lists them in full."
     }
   },
   "Blog": {
@@ -731,7 +780,9 @@
     "waMessage": "Hello, I read your blog article and would like to book an online video consultation.",
     "instagram": "Watch the video on Instagram →",
     "latest": "Latest from the blog",
-    "all": "All articles →"
+    "all": "All articles →",
+    "relatedPosts": "Related articles",
+    "consentLabel": "Consent form for this procedure"
   },
   "Documents": {
     "hubTag": "Documents",
@@ -766,7 +817,9 @@
     "procedureConsentTag": "Consent form",
     "procedureConsentTitle": "Read before your procedure",
     "procedureConsentDesc": "You can already read, download or print the informed consent form for this procedure.",
-    "riskLegend": "Rates are approximate; your personal risk is assessed at your consultation."
+    "riskLegend": "Rates are approximate; your personal risk is assessed at your consultation.",
+    "relatedPosts": "Articles on this topic",
+    "aboutProcedure": "About the procedure"
   },
   "Reviews": {
     "tag": "Patient reviews",
@@ -814,5 +867,9 @@
     "metaDesc": "Real reviews from patients of Murat Ayata, MD on Google and Doktor Takvimi: rhinoplasty, septoplasty and facial aesthetics in Kırklareli, Türkiye.",
     "prev": "Previous reviews",
     "next": "Next reviews"
+  },
+  "NotFound": {
+    "title": "We could not find this page",
+    "desc": "The address may have changed or been typed incorrectly. You can continue from the links below."
   }
 }

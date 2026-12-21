@@ -41,6 +41,7 @@ const t: PostTranslation = {
     { type: 'p', text: 'Dois-je arrêter mon complément de magnésium avant le Botox ? Aucune recommandation clinique ne justifie d’arrêter systématiquement le magnésium uniquement pour le Botox. Il suffit d’informer votre médecin des médicaments et compléments que vous prenez avant le traitement.' },
     { type: 'p', text: 'Le magnésium fait-il durer le Botox plus longtemps ? Aucune donnée clinique ne permet de l’affirmer non plus. Il n’a pas été démontré que le magnésium pris par voie orale modifie l’efficacité ou la durée d’action du Botox.' },
     { type: 'p', text: 'L’effet de mon Botox a disparu plus tôt que prévu : les compléments peuvent-ils en être la cause ? La durée de l’effet dépend de la zone traitée, de la dose, de la technique d’injection et de votre réponse individuelle. Il n’est pas juste d’attribuer un effet plus court uniquement à un complément de vitamines ou de minéraux.' },
+    { type: 'p', text: "Le magnésium agit-il sur les fillers ? Je ne connais aucune étude qui le montre. L’acide hyaluronique n’agit pas par les muscles et les nerfs : le mécanisme évoqué pour le Botox ne s’applique pas. Signalez quand même tous vos compléments, car certains favorisent les bleus." },
     { type: 'h2', text: 'Références scientifiques' },
     {
       type: 'ul',

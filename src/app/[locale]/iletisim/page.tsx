@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import { Metadata } from 'next';
 import { buildMetadata } from '@/i18n/metadata';
 import DoktorTakvimiWidget from '../../components/DoktorTakvimiWidget';
@@ -11,7 +13,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildMetadata(locale, 'contact', '/iletisim');
 }
 
-export default function Iletisim() {
+export default function Iletisim({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   const t = useTranslations('Contact');
   const locale = useLocale();
 

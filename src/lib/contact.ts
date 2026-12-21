@@ -9,15 +9,17 @@ export function usesEmailFirst(locale: string) {
   return locale === 'ru';
 }
 
-const EMAIL_SUBJECT_RU = 'Онлайн-консультация';
+const EMAIL_SUBJECT: Record<string, string> = {
+  ru: 'Онлайн-консультация', tr: 'Online ön görüşme', de: 'Online-Videosprechstunde', fr: 'Consultation vidéo', bg: 'Онлайн видео консултация',
+};
 
 export function whatsappUrl(message?: string) {
   return `https://wa.me/${CLINIC.whatsapp}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
 }
 
-export function emailUrl(message?: string) {
+export function emailUrl(message?: string, locale = 'ru') {
   const body = message ? `&body=${encodeURIComponent(message)}` : '';
-  return `mailto:${CLINIC.email}?subject=${encodeURIComponent(EMAIL_SUBJECT_RU)}${body}`;
+  return `mailto:${CLINIC.email}?subject=${encodeURIComponent(EMAIL_SUBJECT[locale] ?? 'Online video consultation')}${body}`;
 }
 
 /** <a> etiketine doğrudan yayılacak özellikler */

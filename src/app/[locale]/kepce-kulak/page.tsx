@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { buildMetadata } from '@/i18n/metadata';
 import ProcedurePage, { type ProcedureConfig } from '../../components/ProcedurePage';
@@ -19,6 +21,7 @@ const config: ProcedureConfig = {
   consent: ['otoplasti'],
 };
 
-export default function Page() {
+export default function Page({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   return <ProcedurePage config={config} />;
 }

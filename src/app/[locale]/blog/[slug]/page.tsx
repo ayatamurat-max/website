@@ -1,17 +1,25 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import { notFound } from 'next/navigation';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
-import { SITE_URL } from '@/i18n/metadata';
 import { CLINIC } from '@/lib/clinic';
 import { primaryContact } from '@/lib/contact';
-import { getPost, getTranslation, availableLocales, isVisibleIn, type Block } from '@/content/blog';
+import { getPost, getTranslation, availableLocales, isVisibleIn, posts, relatedPosts } from '@/content/blog';
+import { consentList } from '@/content/consent';
+import { fitTitle, SITE_URL } from '@/i18n/metadata';
 import ProcedureIcon from '../../../components/ProcedureIcon';
+import BlogBlock from '../../../components/BlogBlock';
+import PostCards from '../../../components/PostCards';
+import ToolCard from '../../../components/tools/ToolCard';
 import styles from '../blog.module.css';
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
+
+export function generateStaticParams({ params }: { params: { locale: string } }) {
+  return posts.filter((p) => isVisibleIn(p, params.locale)).map((p) => ({ slug: p.slug }));
+}
 
 const path = (locale: string, slug: string) =>
   `${locale === routing.defaultLocale ? '' : `/${locale}`}/blog/${slug}`;
@@ -28,7 +36,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   languages['x-default'] = path('en', slug);
 
   return {
-    title: `${t.title} | ${locale === 'en' || isFallback ? 'Murat Ayata, MD' : 'Op. Dr. Murat Ayata'}`,
+    title: fitTitle(`${t.seoTitle ?? t.title} | ${locale === 'en' || isFallback ? 'Murat Ayata, MD' : 'Op. Dr. Murat Ayata'}`),
     description: t.description,
     alternates: { canonical: path(isFallback ? 'en' : locale, slug), languages },
     openGraph: {
@@ -42,42 +50,9 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   };
 }
 
-function renderBlock(block: Block, i: number) {
-  switch (block.type) {
-    case 'h2':
-      return <h2 key={i}>{block.text}</h2>;
-    case 'p':
-      return <p key={i}>{block.text}</p>;
-    case 'ul':
-      return (
-        <ul key={i}>
-          {block.items.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      );
-    case 'steps':
-      return (
-        <ol key={i} className={styles.steps}>
-          {block.items.map((s) => (
-            <li key={s.title}>
-              <strong>{s.title}</strong>
-              {s.text}
-            </li>
-          ))}
-        </ol>
-      );
-    case 'callout':
-      return (
-        <aside key={i} className={styles.callout}>
-          {block.text}
-        </aside>
-      );
-  }
-}
-
 export default async function BlogPost({ params }: Params) {
   const { locale, slug } = await params;
+  setRequestLocale(locale);
   const post = getPost(slug);
   if (!post || !isVisibleIn(post, locale)) notFound();
 
@@ -87,6 +62,8 @@ export default async function BlogPost({ params }: Params) {
   const fmt = new Intl.DateTimeFormat(locale, { dateStyle: 'long' });
   const contact = primaryContact(locale, t('waMessage'));
 
+  const consentForms = post.consent ? consentList(locale).filter((f) => post.consent!.includes(f.slug)) : [];
+
   // İlgili işlemin adı: menüdeki/işlem sayfalarındaki başlıklardan
   let relatedTitle = '';
   if (post.procedure) {
@@ -95,7 +72,7 @@ export default async function BlogPost({ params }: Params) {
     else if (href === '/international-patients') relatedTitle = tHeader('international');
     else {
       const map: Record<string, string> = {
-        '/septoplasti': 'septoplasty', '/kepce-kulak': 'otoplasty', '/goz-kapagi-estetigi': 'blepharoplasty',
+        '/septoplasti': 'septoplasty', '/temporal-lift': 'temporalLift', '/kepce-kulak': 'otoplasty', '/goz-kapagi-estetigi': 'blepharoplasty',
         '/boyun-gidi-estetigi': 'neck', '/botoks': 'botox', '/dermal-dolgu': 'filler',
         '/mezoterapi-prp': 'meso', '/ameliyatsiz-yuz-genclestirme': 'rejuvenation',
       };
@@ -140,7 +117,9 @@ export default async function BlogPost({ params }: Params) {
 
       <article className={`container ${styles.article}`} lang={lang}>
         {isFallback && <p className={styles.note} lang={locale}>{t('englishNote')}</p>}
-        {tr.body.map(renderBlock)}
+        {tr.body.map((block, i) => <BlogBlock key={i} block={block} />)}
+
+        {post.tool && <ToolCard slug={post.tool} />}
 
         {post.instagramUrl && (
           <a href={post.instagramUrl} target="_blank" rel="noopener noreferrer" className={styles.instagram}>
@@ -160,6 +139,15 @@ export default async function BlogPost({ params }: Params) {
           </Link>
         )}
 
+        {consentForms.length > 0 && (
+          <p className={styles.consentLinks} lang={locale}>
+            {t('consentLabel')}:{' '}
+            {consentForms.map((f, i) => (
+              <span key={f.slug}>{i > 0 && ' · '}<Link href={`/belgeler/onam-formlari/${f.slug}`}>{f.title}</Link></span>
+            ))}
+          </p>
+        )}
+
         <p className={styles.disclaimer} lang={locale}>{t('disclaimer')}</p>
       </article>
 
@@ -172,6 +160,8 @@ export default async function BlogPost({ params }: Params) {
           </a>
         </div>
       </section>
+
+      <PostCards title={t('relatedPosts')} posts={relatedPosts(post, locale)} />
     </>
   );
 }

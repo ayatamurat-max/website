@@ -54,6 +54,8 @@ const t: PostTranslation = {
       type: 'p',
       text: 'Einem Patienten einfach zu sagen, er solle das Spray absetzen, erfasst nur die halbe Geschichte. Was ich wirklich wissen möchte, ist, warum er das Spray überhaupt gebraucht hat. Dahinter kann eine Nasenscheidewandverkrümmung (Septumdeviation) stecken, vergrößerte Nasenmuscheln, eine allergische Rhinitis, eine chronische Sinusitis, Nasenpolypen oder mehreres davon gleichzeitig.',
     },
+    { type: 'p', text: "Auch Allergiesprays mit Azelastin gehören nicht dazu. Azelastin ist ein Antihistaminikum; es wirkt gegen die Allergie und verengt nicht die Gefäße, ein Rebound-Effekt ist nicht zu erwarten. Manche Präparate enthalten zusätzlich Kortison. Achten Sie auf den Wirkstoff: Bei Oxymetazolin oder Xylometazolin ist die Dauer begrenzt." },
+    { type: 'p', text: "Bleibt nach dem Absetzen immer dieselbe Seite verstopft, kann eine schiefe Nasenscheidewand dahinterstecken; dann kommt eine [Septumplastik](/septoplasti) infrage." },
     { type: 'h2', text: 'Wie die Behandlung geplant wird' },
     {
       type: 'steps',

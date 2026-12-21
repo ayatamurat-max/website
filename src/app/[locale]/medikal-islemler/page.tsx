@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import { Metadata } from 'next';
 import { buildMetadata } from '@/i18n/metadata';
 
@@ -10,7 +12,8 @@ import { useTranslations } from 'next-intl';
 import ProcedureIcon from '../../components/ProcedureIcon';
 import { Link } from '@/i18n/navigation';
 
-export default function MedikalIslemler() {
+export default function MedikalIslemler({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   const t = useTranslations('Medical');
   const tRhino = useTranslations('Rhinoplasty');
 

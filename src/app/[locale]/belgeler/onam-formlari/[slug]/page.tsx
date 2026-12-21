@@ -1,19 +1,26 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
-import { SITE_URL } from '@/i18n/metadata';
+import { fitTitle, SITE_URL } from '@/i18n/metadata';
+import { postsForConsent, postsForProcedure } from '@/content/blog';
+import { procedureOfConsent } from '@/lib/procedures';
+import PostCards from '../../../../components/PostCards';
 import { CLINIC } from '@/lib/clinic';
 import { breadcrumbJsonLd } from '@/lib/schema';
-import { consentLocales, consentPdfName, consentPdfUrl, getConsent, type RiskItem } from '@/content/consent';
+import { CONSENT_SLUGS, consentLocales, consentPdfName, consentPdfUrl, getConsent, type RiskItem } from '@/content/consent';
 import ConsentActions from '../../../../components/ConsentActions';
 import JsonLd from '../../../../components/JsonLd';
 import { md } from '../../../../components/Md';
 import styles from '../../belgeler.module.css';
 
 type Params = { params: Promise<{ locale: string; slug: string }> };
+
+export function generateStaticParams() {
+  return CONSENT_SLUGS.map((slug) => ({ slug }));
+}
 
 const LANG_NAMES: Record<string, string> = {
   tr: 'Türkçe', en: 'English', ru: 'Русский', de: 'Deutsch', fr: 'Français', bg: 'Български',
@@ -29,8 +36,8 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: 'Meta' });
   const languages: Record<string, string> = {};
   for (const l of consentLocales(slug)) languages[l] = pagePath(l, slug);
-  languages['x-default'] = pagePath(routing.defaultLocale, slug);
-  const title = t('consentFormTitle', { title: data.form.title });
+  languages['x-default'] = pagePath('en', slug);
+  const title = fitTitle(t('consentFormTitle', { title: data.form.title }));
   const description = t('consentFormDesc', { title: data.form.title });
   return {
     title,
@@ -52,6 +59,7 @@ const WarnIcon = () => (
 
 export default async function ConsentFormPage({ params }: Params) {
   const { locale, slug } = await params;
+  setRequestLocale(locale);
   const data = getConsent(locale, slug);
   if (!data) notFound();
   const { form: f, common: c, pdf } = data;
@@ -187,6 +195,13 @@ export default async function ConsentFormPage({ params }: Params) {
     publisher: { '@type': 'MedicalClinic', name: CLINIC.name, url: SITE_URL },
   };
 
+  // Formdan ilgili işlem sayfasına ve yazılara bağlantı
+  const proc = procedureOfConsent(slug);
+  const procTitle = proc && (proc.key === 'rhinoplasty'
+    ? (await getTranslations({ locale, namespace: 'Rhinoplasty' }))('tag')
+    : (await getTranslations({ locale, namespace: 'Procedures' }))(`${proc.key}.tag`));
+  const related = [...new Set([...postsForConsent(slug, locale), ...(proc ? postsForProcedure(proc.href, locale, 3) : [])])].slice(0, 4);
+
   const otherLangs = consentLocales(slug).filter((l) => l !== locale);
 
   return (
@@ -249,6 +264,9 @@ export default async function ConsentFormPage({ params }: Params) {
             <div className={styles.bottomBar}>
               <h2>{f.title}: {L.doc_title}</h2>
               <ConsentActions pdfUrl={pdfUrl} fileName={pdfName} downloadLabel={t('downloadPdf')} printLabel={t('print')} meta={pdfMeta} compact />
+              {proc && (
+                <p><Link href={proc.href} className={styles.procLink}>{t('aboutProcedure')}: {procTitle} →</Link></p>
+              )}
               {otherLangs.length > 0 && (
                 <div className={styles.langs}>
                   <span>{t('otherLanguages')}:</span>
@@ -261,6 +279,8 @@ export default async function ConsentFormPage({ params }: Params) {
           </article>
         </div>
       </div>
+
+      <PostCards title={t('relatedPosts')} posts={related} />
     </>
   );
 }

@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { useLocale, useTranslations } from "next-intl";
@@ -14,7 +16,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildMetadata(locale, "home", "/");
 }
 
-export default function Home() {
+export default function Home({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   const t = useTranslations('Home');
   const tNav = useTranslations('Header');
   const tBlog = useTranslations('Blog');

@@ -5,6 +5,8 @@ import { Link } from '@/i18n/navigation';
 import { primaryContact } from '@/lib/contact';
 import ProcedureIcon, { type ProcedureIconName } from './ProcedureIcon';
 import ConsentBand from './ConsentBand';
+import PostCards from './PostCards';
+import { postsForProcedure } from '@/content/blog';
 import ReviewsSection from './reviews/ReviewsSection';
 // Rinoplasti sayfasıyla aynı görsel dil
 import styles from '../[locale]/rinoplasti/rinoplasti.module.css';
@@ -203,6 +205,8 @@ export default function ProcedurePage({ config }: { config: ProcedureConfig }) {
           </div>
         </section>
       )}
+
+      <PostCards title={c('postsTitle')} posts={postsForProcedure(config.path, locale)} />
 
       {config.consent && <ConsentBand slugs={config.consent} />}
 

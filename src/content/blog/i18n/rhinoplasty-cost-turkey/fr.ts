@@ -2,6 +2,7 @@ import type { PostTranslation } from '../../types';
 
 const t: PostTranslation = {
   title: 'Combien coûte une rhinoplastie en Turquie ? Prix de l’opération et budget total',
+  seoTitle: "Prix d’une rhinoplastie en Turquie et budget total",
   description:
     'Rhinoplastie en Turquie : mon tarif est de 2 300 € bilan préopératoire compris. Ce qui est inclus, ce qui ne l’est pas, la durée du séjour et le budget total à prévoir.',
   readMinutes: 7,

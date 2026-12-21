@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#112240"/><stop offset="1" stop-color="#0A192F"/></linearGradient>
+    <radialGradient id="glow" cx="900" cy="400" r="620" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E5A93C" stop-opacity="0.10"/><stop offset="1" stop-color="#E5A93C" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow2" cx="220" cy="820" r="520" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00B4D8" stop-opacity="0.10"/><stop offset="1" stop-color="#00B4D8" stop-opacity="0"/></radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" fill-opacity="0.06"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <rect width="1600" height="900" fill="url(#glow2)"/>
+  <circle cx="1130" cy="400" r="300" fill="none" fill-opacity="1" stroke="#E5A93C" stroke-opacity="0.35" stroke-width="1.5"/><circle cx="1130" cy="400" r="352" fill="none" fill-opacity="1" stroke="#E5A93C" stroke-opacity="0.13" stroke-width="1.5"/><path d="M200 700 C420 700 430 560 640 560 C850 560 850 690 1040 640 C1100 624 1130 590 1130 560" fill="none" stroke="#E5A93C" stroke-opacity="0.8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 14"/><path d="M1130 560 C1060 470 1010 410 1010 350 C1010 282 1064 230 1130 230 C1196 230 1250 282 1250 350 C1250 410 1200 470 1130 560 Z" fill="none" stroke="#00B4D8" stroke-opacity="0.95" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /><circle cx="1130" cy="350" r="44" fill="none" fill-opacity="1" stroke="#ffffff" stroke-opacity="0.85" stroke-width="3.2"/><g transform="translate(360 250) rotate(18) scale(9)" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="3.2" stroke-linejoin="round"><path d="M2 14 L30 14 C34 14 38 15.5 38 17 C38 18.500 34 20 30 20 L20 20 L12 31 L8 31 L12 20 L5 20 L2.500 23 L0 23 L1.500 17 Z" vector-effect="non-scaling-stroke"/><path d="M20 14 L13 4 L9.500 4 L12 14" vector-effect="non-scaling-stroke"/></g><circle cx="200" cy="700" r="9" fill="none" fill-opacity="1" stroke="#E5A93C" stroke-opacity="1" stroke-width="3"/>
+</svg>

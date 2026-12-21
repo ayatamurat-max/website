@@ -9,6 +9,7 @@ export const SOCIAL_LINKS = [
   'https://www.instagram.com/op.dr.muratayata/',
   'https://x.com/muratayataMD',
   'https://www.linkedin.com/in/murat-ayata-08203212b/',
+  'https://www.youtube.com/@Op.Dr.MuratAyata',
   'https://www.doktortakvimi.com/murat-ayata/kulak-burun-bogaz/kirklareli',
 ];
 
@@ -26,7 +27,7 @@ export function physicianJsonLd(locale: string) {
     '@id': `${SITE_URL}/#physician`,
     name: isTr ? 'Op. Dr. Murat Ayata' : 'Murat Ayata, MD',
     url: absoluteUrl(locale, '/'),
-    image: `${SITE_URL}/images/hero-bg.jpg`,
+    image: `${SITE_URL}/images/portrait.jpg`,
     telephone: CLINIC.phoneTel,
     email: CLINIC.email,
     medicalSpecialty: 'Otolaryngologic',
@@ -41,8 +42,8 @@ export function physicianJsonLd(locale: string) {
       postalCode: '39100',
       addressCountry: 'TR',
     },
-    areaServed: ['Kırklareli', 'Lüleburgaz', 'Edirne', 'Tekirdağ', 'Türkiye'],
-    availableLanguage: ['tr', 'en'],
+    areaServed: ['Kırklareli', 'Lüleburgaz', 'Edirne', 'Tekirdağ', 'Türkiye', 'Bulgaria', 'Europe'],
+    availableLanguage: ['tr', 'en'], // diğer dillerde çeviri desteğiyle iletişim kuruluyor
     sameAs: SOCIAL_LINKS,
     worksFor: {
       '@type': 'MedicalClinic',

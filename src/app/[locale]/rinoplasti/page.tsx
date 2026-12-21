@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import type { Metadata } from 'next';
 import { useLocale, useTranslations } from 'next-intl';
 import { buildMetadata } from '@/i18n/metadata';
@@ -6,6 +8,9 @@ import { breadcrumbJsonLd, faqJsonLd } from '@/lib/schema';
 import JsonLd from '../../components/JsonLd';
 import ProcedureIcon from '../../components/ProcedureIcon';
 import ConsentBand from '../../components/ConsentBand';
+import PostCards from '../../components/PostCards';
+import ToolCard from '../../components/tools/ToolCard';
+import { postsForProcedure } from '@/content/blog';
 import ReviewsSection from '../../components/reviews/ReviewsSection';
 import styles from './rinoplasti.module.css';
 
@@ -14,9 +19,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildMetadata(locale, 'rhino', '/rinoplasti');
 }
 
-export default function Rinoplasti() {
+export default function Rinoplasti({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   const t = useTranslations('Rhinoplasty');
   const tNav = useTranslations('Header');
+  const tCommon = useTranslations('ProcedureCommon');
   const locale = useLocale();
   const contact = primaryContact(locale, t('waMessage'));
 
@@ -174,6 +181,13 @@ export default function Rinoplasti() {
 
       {/* Hasta yorumları — yalnızca yabancı dillerde */}
       <ReviewsSection tag="rhinoplasty" soft />
+
+      {/* Rinoplasti yazıları ve araçlar */}
+      <PostCards title={tCommon('postsTitle')} posts={postsForProcedure('/rinoplasti', locale, 9)} />
+      <div className="container">
+        <ToolCard slug="on-degerlendirme" />
+        <ToolCard slug="iyilesme-takvimi" />
+      </div>
 
       {/* Final CTA */}
       <ConsentBand slugs={['rinoplasti']} />

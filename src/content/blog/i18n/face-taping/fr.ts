@@ -1,9 +1,8 @@
 import type { PostTranslation } from '../../types';
 
 const t: PostTranslation = {
-  title: 'Face taping, gua sha, yoga du visage : le changement dans le miroir est-il durable ?',
-  description:
-    'Les réseaux sociaux ont constitué un vaste répertoire pour façonner le visage. Que peuvent faire le face taping, le gua sha et le yoga du visage, que ne peuvent-ils pas faire, et que faut-il pour un changement durable ?',
+  title: "Taping visage avant/après : l’effet est-il durable ?",
+  description: "Face taping, gua sha, yoga du visage : ce que montre vraiment le « avant/après », combien de temps l’effet dure et quand il peut irriter la peau. Avis d’un chirurgien ORL.",
   readMinutes: 4,
   body: [
     { type: 'p', text: 'Les réseaux sociaux nous ont offert un répertoire assez vaste pour façonner le visage : face taping, gua sha, yoga du visage... Il ne faut pas tout mettre dans le même panier. Il faut examiner séparément ce que fait chacune de ces méthodes.' },

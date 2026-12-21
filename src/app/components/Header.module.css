@@ -43,7 +43,7 @@
   display: none;
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .nav {
     display: flex;
     gap: 2rem;
@@ -51,7 +51,7 @@
 }
 
 /* Mobile Nav */
-@media (max-width: 1439px) {
+@media (max-width: 1199px) {
   .nav {
     position: fixed;
     top: 80px;
@@ -113,7 +113,7 @@
   align-items: center;
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .mobileCta {
     display: none;
   }
@@ -123,7 +123,7 @@
   display: none;
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .cta {
     display: flex;
     align-items: center;
@@ -142,7 +142,7 @@
   align-items: center;
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   /* On desktop, switcher stays in the header bar too, or next to navigation */
   .headerSwitcher {
     margin-right: 0.5rem;
@@ -163,7 +163,7 @@
   z-index: 101;
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .menuButton {
     display: none;
   }
@@ -194,10 +194,11 @@
 
 
 /* Geniş ekranda tam menü: tek satır, simgesiz, biraz daha geniş kapsayıcı. Daha dar ekranlarda hamburger menü. */
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .headerContainer {
     max-width: 1480px;
     height: 88px;
+    gap: 1rem;
   }
 
   .nav {
@@ -248,7 +249,7 @@
   color: var(--color-secondary);
 }
 
-@media (max-width: 1439px) {
+@media (max-width: 1199px) {
   .nav {
     overflow-y: auto;
   }
@@ -271,7 +272,7 @@
   }
 }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .dropdown {
     position: absolute;
     top: 100%;
@@ -321,5 +322,51 @@
 
   .dropdownLink:hover {
     background: #F2F8FA;
+  }
+}
+
+/* Dizüstü genişliği: menü açık kalır, öğeler biraz sıkışır */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .nav {
+    gap: 0.85rem;
+  }
+
+  .navLink {
+    font-size: 0.82rem;
+  }
+
+  .logo img {
+    width: 140px !important;
+  }
+
+  .headerRight {
+    order: 3;
+  }
+
+  .cta {
+    display: none;
+  }
+}
+
+/* Rusça ve Fransızca menü adları daha uzun */
+@media (min-width: 1200px) {
+  .nav:lang(ru),
+  .nav:lang(fr) {
+    gap: 0.75rem;
+  }
+
+  .nav:lang(ru) .navLink,
+  .nav:lang(fr) .navLink {
+    font-size: 0.82rem;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .nav:lang(ru) {
+    gap: 0.7rem;
+  }
+
+  .nav:lang(ru) .navLink {
+    font-size: 0.76rem;
   }
 }

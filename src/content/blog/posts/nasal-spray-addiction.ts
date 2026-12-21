@@ -17,9 +17,8 @@ const post: Post = {
     fr,
     bg,
     tr: {
-      title: 'Burun spreyi bağımlılığı: “Hocam, bunu bırakamıyorum”',
-      description:
-        'Burnu hızla açan spreyler uzun süre kullanıldığında burnu yeniden tıkayabilir. Rinitis medikamentoza nedir, hangi spreyler bu gruba girmez ve asıl sorulması gereken soru ne?',
+      title: "Burun Spreyi Bağımlılığı Nasıl Geçer? KBB Uzmanı Anlatıyor",
+      description: "Burun açıcı sprey bağımlılığı neden olur, nasıl bırakılır, ne zaman doktora gitmeli? Op. Dr. Murat Ayata açıklıyor.",
       readMinutes: 6,
       body: [
         {
@@ -83,6 +82,8 @@ const post: Post = {
             'Ya da bunların birkaçı bir arada olabilir.',
           ],
         },
+        { type: 'p', text: "Azelastin içeren alerji spreyleri de bu gruba girmez. Azelastin bir antihistaminiktir; damarı büzerek değil, alerjiyi baskılayarak çalışır ve geri tepme tıkanıklığı yapması beklenmez. Bazı ürünlerde kortizonla birlikte bulunur. Kutunun üzerindeki etken maddeye bakın: oksimetazolin ya da ksilometazolin yazıyorsa süre sınırı vardır." },
+        { type: 'p', text: "Spreyi bıraktıktan sonra tıkanıklık hep aynı taraftaysa altta bir septum eğriliği olabilir; o zaman [septoplasti](/septoplasti) değerlendirilir." },
         { type: 'h2', text: 'Tedavi nasıl planlanır?' },
         {
           type: 'p',
@@ -156,6 +157,8 @@ const post: Post = {
           type: 'p',
           text: 'Simply telling a patient to stop the spray misses half of the story. What I really want to know is why they needed the spray in the first place. It may be a deviated septum, enlarged turbinates, allergic rhinitis, chronic sinusitis, nasal polyps, or several of these together.',
         },
+        { type: 'p', text: "Allergy sprays containing azelastine are not in this group either. Azelastine is an antihistamine; it works by calming the allergy, not by constricting blood vessels, and is not expected to cause rebound congestion. Some products combine it with a steroid. Check the active ingredient on the box: with oxymetazoline or xylometazoline there is a time limit." },
+        { type: 'p', text: "If the same side stays blocked after you have stopped the spray, a deviated septum may lie underneath; then [septoplasty](/septoplasti) is considered." },
         { type: 'h2', text: 'How treatment is planned' },
         {
           type: 'steps',

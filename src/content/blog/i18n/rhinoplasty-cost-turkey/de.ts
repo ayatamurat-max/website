@@ -2,6 +2,7 @@ import type { PostTranslation } from '../../types';
 
 const t: PostTranslation = {
   title: 'Was kostet eine Nasenkorrektur in der Türkei? OP-Preis und Gesamtkosten',
+  seoTitle: "Nasen-OP in der Türkei: Kosten und Gesamtbudget",
   description:
     'Nasenkorrektur (Rhinoplastik) in der Türkei: Mein Honorar beträgt 2.300 € inklusive Voruntersuchungen. Was enthalten ist, was nicht, wie lange Sie bleiben und mit welchem Gesamtbudget Sie rechnen sollten.',
   readMinutes: 7,

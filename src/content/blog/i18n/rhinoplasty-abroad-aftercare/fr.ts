@@ -2,6 +2,7 @@ import type { PostTranslation } from '../../types';
 
 const t: PostTranslation = {
   title: 'Rhinoplastie à l’étranger : combien de temps rester, voyager seul(e) et ce qui se passe après le retour',
+  seoTitle: "Rhinoplastie à l’étranger : durée du séjour et avion",
   description:
     'Un guide pratique pour les patients internationaux qui viennent à Kırklareli pour une rhinoplastie : combien de temps rester, quand les attelles sont retirées, voyager seul(e), le suivi après le retour et pourquoi la proximité de la frontière compte.',
   readMinutes: 5,
@@ -50,6 +51,9 @@ const t: PostTranslation = {
         'Discutez de votre calendrier de suivi après le retour et de la façon d’envoyer des photos.',
       ],
     },
+    { type: 'h2', text: "Quand prendre l’avion après une rhinoplastie ?" },
+    { type: 'p', text: "Le service de santé britannique (NHS) et la société américaine ASPS conseillent d’attendre 7 à 10 jours avant de prendre l’avion après une chirurgie esthétique du visage, car l’opération et un long vol augmentent le risque de caillot. Prévoyez donc le retour au plus tôt le 7e jour, une fois l’attelle retirée et l’examen fait, avec un billet modifiable. Si vous avez déjà eu une phlébite, prenez la pilule ou avez un long vol, dites-le en consultation ; je pourrai vous demander de rester plus longtemps." },
+    { type: 'p', text: "Source : https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery-abroad/" },
     { type: 'h2', text: 'Questions fréquentes' },
     { type: 'p', text: 'Puis-je prendre l’avion quelques jours après l’opération ? Les premiers jours sont ceux où le nez a besoin du suivi le plus rapproché. C’est pourquoi je recommande de prévoir votre retour après le retrait des attelles et le dernier contrôle – généralement vers le sixième ou le septième jour.' },
     { type: 'p', text: 'Dois-je venir accompagné(e) ? Non ; certains patients viennent seuls. L’essentiel est d’avoir à l’avance un plan clair pour l’hébergement, le transport, les médicaments et la communication.' },

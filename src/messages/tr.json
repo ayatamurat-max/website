@@ -12,7 +12,8 @@
     "international": "Yurt Dışı Hastalar",
     "blog": "Blog",
     "documents": "Belgeler",
-    "consentForms": "Onam Formları"
+    "consentForms": "Onam Formları",
+    "tools": "Araçlar"
   },
   "Footer": {
     "description": "Kulak Burun Boğaz ve Baş Boyun Cerrahisi Uzmanı. Estetik ve sağlık için modern, kanıta dayalı çözümler.",
@@ -206,7 +207,9 @@
     "consentTitle": "Aydınlatılmış Onam Formları | Op. Dr. Murat Ayata",
     "consentDesc": "Rinoplasti, septoplasti, otoplasti, göz kapağı estetiği, botoks, dolgu ve diğer işlemler için aydınlatılmış onam formları. İşlemden önce okuyun, PDF olarak indirin ve yazdırın.",
     "consentFormTitle": "{title} Onam Formu | Op. Dr. Murat Ayata",
-    "consentFormDesc": "{title}: işlemin nasıl yapıldığı, beklenen faydalar, alternatifler, iyileşme süreci ve olası riskler. İşlemden önce okuyun, PDF olarak indirin ve yazdırın."
+    "consentFormDesc": "{title}: işlemin nasıl yapıldığı, beklenen faydalar, alternatifler, iyileşme süreci ve olası riskler. İşlemden önce okuyun, PDF olarak indirin ve yazdırın.",
+    "temporalLiftTitle": "Temporal Lift (Şakak Germe) | Op. Dr. Murat Ayata",
+    "temporalLiftDesc": "Temporal lift nedir, kimlere uygundur, iz kalır mı? Saç içinden kaş dışı ve göz köşesi germe ameliyatının süreci, iyileşmesi ve riskleri."
   },
   "Rhinoplasty": {
     "tag": "Rinoplasti",
@@ -356,7 +359,8 @@
     "relatedTitle": "İlgili işlemler",
     "learnMore": "Detaylı Bilgi →",
     "finalTitle": "Beklentilerinizi konuşalım",
-    "finalDesc": "Şikâyetlerinizi konuşmak ve size özel bir plan almak için online görüntülü ön görüşme randevusu alın."
+    "finalDesc": "Şikâyetlerinizi konuşmak ve size özel bir plan almak için online görüntülü ön görüşme randevusu alın.",
+    "postsTitle": "Bu konudaki yazılar"
   },
   "Procedures": {
     "septoplasty": {
@@ -708,6 +712,51 @@
       "f4A": "Erken yaşlanma belirtilerinde iyi bir seçenek olabilir; daha ileri sarkmalarda cerrahi daha iyi sonuç verebilir.",
       "f5Q": "Yurt dışından geliyorum, ne kadar kalmalıyım?",
       "f5A": "Konaklamanız gerekmez. Uygulamanın yapıldığı gün dönebilirsiniz."
+    },
+    "temporalLift": {
+      "tag": "Temporal Lift",
+      "title": "Kaşın dışı ve göz köşesi için saç içinden germe.",
+      "intro": "Yaşla birlikte önce kaşın dış ucu ve gözün dış köşesi iner; yüz dinlenmiş olsa bile yorgun görünür. Temporal lift bu bölgeyi, şakakta saçın içine gizlenen kesilerden yukarı ve geriye taşır.",
+      "waMessage": "Merhaba, temporal lift hakkında online görüntülü ön görüşme randevusu almak istiyorum.",
+      "fact1Label": "Anestezi",
+      "fact1Value": "Genel anestezi",
+      "fact2Label": "Süre",
+      "fact2Value": "1 – 2 saat",
+      "fact3Label": "Hastanede kalış",
+      "fact3Value": "1 gece",
+      "fact4Label": "Zımba / dikişler",
+      "fact4Value": "7 – 14. günde alınır",
+      "whatTitle": "Temporal lift nedir?",
+      "whatDesc": "Temporal lift (şakak germe), kaşın dış bölümünü ve göz köşesini kaldıran bir ameliyattır. Kaşın iç kısmını, alnın tamamını ya da göz kapağındaki fazla deriyi tek başına düzeltmez; gerekirse göz kapağı estetiğiyle birlikte planlanır.",
+      "who1": "Kaşının dış ucu düşük olanlar",
+      "who2": "Göz köşesinde yorgun ya da üzgün ifade",
+      "who3": "Üst kapağın dış kısmında ağırlık hissi",
+      "who4": "Botoksla elde edilen kaş kaldırmayı yetersiz bulanlar",
+      "approachTitle": "Dinlenmiş bir bakış, şaşkın bir ifade değil",
+      "a1Title": "Önce doğru teşhis",
+      "a1Desc": "Sorun kaşta mı, kapakta mı, ikisinde de mi? Yanlış bölgeye yapılan germe sonuç vermez.",
+      "a2Title": "Ölçülü kaldırma",
+      "a2Desc": "Amaç aşırı çekik bir göz değil, eski konumuna yaklaşan bir kaştır.",
+      "a3Title": "Saç içinde kesi",
+      "a3Desc": "Kesiler şakakta, saçın içindedir. Yüzde görünen iz kalmaz.",
+      "j1Title": "Ön görüşme",
+      "j1Desc": "Şikâyetinizi online görüntülü görüşmede veya yüz yüze konuşuruz.",
+      "j2Title": "Planlama",
+      "j2Desc": "Kaş ve göz köşesi otururken ve ayakta değerlendirilir, kaldırma yönü birlikte işaretlenir.",
+      "j3Title": "Ameliyat",
+      "j3Desc": "Hastanede, genel anestezi altında yapılır; bir gece kalırsınız.",
+      "j4Title": "İyileşme",
+      "j4Desc": "İlk haftalarda kaş planlanandan yüksek durabilir. Son görünüm 3 – 6 ayda oturur.",
+      "f1Q": "Temporal lift ile göz kapağı estetiği aynı şey mi?",
+      "f1A": "Hayır. Göz kapağı estetiği kapaktaki fazla deriyi alır, temporal lift kaşın dışını ve göz köşesini kaldırır. Bazı kişilerde ikisi birlikte gerekir.",
+      "f2Q": "İz kalır mı?",
+      "f2A": "Kesi saçın içindedir. Kesi çevresinde geçici saç dökülmesi olabilir; saç genellikle 2 – 4 ayda geri gelir.",
+      "f3Q": "Sonuç ne kadar sürer?",
+      "f3A": "Kişiye göre değişir, genellikle birkaç yıldır. Doğal yaşlanma devam eder.",
+      "f4Q": "İşe ne zaman dönebilirim?",
+      "f4A": "Çoğu kişi masa başı işe 5 – 7 günde döner. Yoğun egzersiz için en az 3 – 4 hafta beklenir.",
+      "f5Q": "Riskleri neler?",
+      "f5A": "Asimetri, saç kesisi çevresinde uyuşukluk, geçici saç dökülmesi, nadiren kaş kaldırmada geçici zayıflık ve kan toplanması olabilir. Tamamı onam formunda yazılıdır."
     }
   },
   "Blog": {
@@ -728,7 +777,9 @@
     "waMessage": "Merhaba, blogdaki yazınızı okudum ve online görüntülü ön görüşme randevusu almak istiyorum.",
     "instagram": "Bu konunun videosunu Instagram’da izleyin →",
     "latest": "Blogdan son yazılar",
-    "all": "Tüm yazılar →"
+    "all": "Tüm yazılar →",
+    "relatedPosts": "İlgili yazılar",
+    "consentLabel": "Bu işlemin onam formu"
   },
   "Documents": {
     "hubTag": "Belgeler",
@@ -763,6 +814,12 @@
     "procedureConsentTag": "Onam formu",
     "procedureConsentTitle": "İşlemden önce okuyun",
     "procedureConsentDesc": "Bu işlemin aydınlatılmış onam formunu şimdiden okuyabilir, indirebilir veya yazdırabilirsiniz.",
-    "riskLegend": "Oranlar yaklaşık değerlerdir; kişisel riskiniz muayenede değerlendirilir."
+    "riskLegend": "Oranlar yaklaşık değerlerdir; kişisel riskiniz muayenede değerlendirilir.",
+    "relatedPosts": "Bu konudaki yazılar",
+    "aboutProcedure": "İşlem hakkında"
+  },
+  "NotFound": {
+    "title": "Aradığınız sayfa bulunamadı",
+    "desc": "Adres değişmiş ya da yanlış yazılmış olabilir. Aşağıdaki bağlantılardan devam edebilirsiniz."
   }
 }

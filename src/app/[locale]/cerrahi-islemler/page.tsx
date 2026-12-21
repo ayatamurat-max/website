@@ -1,3 +1,5 @@
+import { use } from 'react';
+import { setRequestLocale } from 'next-intl/server';
 import { Metadata } from 'next';
 import { buildMetadata } from '@/i18n/metadata';
 
@@ -10,8 +12,10 @@ import { useTranslations } from 'next-intl';
 import ProcedureIcon from '../../components/ProcedureIcon';
 import { Link } from '@/i18n/navigation';
 
-export default function CerrahiIslemler() {
+export default function CerrahiIslemler({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale);
   const t = useTranslations('Surgical');
+  const tProc = useTranslations('Procedures');
   const tRhino = useTranslations('Rhinoplasty');
 
   const surgeries = [
@@ -19,7 +23,8 @@ export default function CerrahiIslemler() {
     { icon: 'septoplasty' as const, title: t('surgeries.s2_title'), desc: t('surgeries.s2_desc'), href: '/septoplasti' },
     { icon: 'otoplasty' as const, title: t('surgeries.s3_title'), desc: t('surgeries.s3_desc'), href: '/kepce-kulak' },
     { icon: 'eyelid' as const, title: t('surgeries.s4_title'), desc: t('surgeries.s4_desc'), href: '/goz-kapagi-estetigi' },
-    { icon: 'neck' as const, title: t('surgeries.s5_title'), desc: t('surgeries.s5_desc'), href: '/boyun-gidi-estetigi' }
+    { icon: 'neck' as const, title: t('surgeries.s5_title'), desc: t('surgeries.s5_desc'), href: '/boyun-gidi-estetigi' },
+    { icon: 'rejuvenation' as const, title: tProc('temporalLift.tag'), desc: tProc('temporalLift.whatDesc'), href: '/temporal-lift' }
   ];
 
   return (
@@ -33,7 +38,7 @@ export default function CerrahiIslemler() {
           </p>
         </div>
         
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))', gap: '2rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(350px, 100%), 1fr))', gap: '2rem' }}>
           {surgeries.map((s, i) => (
             <div key={i} style={{ padding: '2.5rem', backgroundColor: 'var(--color-primary-light)', color: 'white', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-md)' }}>
               <div style={{ width: '56px', height: '56px', borderRadius: '50%', border: '1px solid rgba(229,169,60,0.45)', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--color-accent)', marginBottom: '1.25rem' }}>

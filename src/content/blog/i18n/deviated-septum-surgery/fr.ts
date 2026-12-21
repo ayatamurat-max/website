@@ -42,6 +42,8 @@ const t: PostTranslation = {
       type: 'p',
       text: 'Lorsque la déviation est réellement la cause de vos symptômes, la septoplastie la corrige par les narines, sans cicatrice visible. Dans ma pratique, l’intervention dure environ une heure sous anesthésie générale, en ambulatoire, et elle peut être associée à une rhinoplastie si vous souhaitez également modifier la forme du nez.',
     },
+    { type: 'h2', text: "La septoplastie change-t-elle la forme du nez ?" },
+    { type: 'p', text: "La septoplastie vise la respiration, pas la forme ; aucun changement extérieur net n’est attendu. Rarement, si le soutien est faible, l’arête peut s’affaisser légèrement ou la pointe descendre. Si le nez est aussi dévié à l’extérieur, la septoplastie seule ne le corrige pas ; on parle alors de septorhinoplastie, qui traite la forme et la respiration ensemble. La différence est expliquée [dans cet article](/blog/septoplasty-vs-rhinoplasty)." },
   ],
 };
 

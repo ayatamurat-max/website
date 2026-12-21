@@ -54,6 +54,8 @@ const t: PostTranslation = {
       type: 'p',
       text: 'Se contenter de dire à un patient d’arrêter le spray, c’est passer à côté de la moitié de l’histoire. Ce que je veux vraiment savoir, c’est pourquoi il a eu besoin de ce spray au départ. Il peut s’agir d’une déviation de la cloison nasale (septum), de cornets hypertrophiés, d’une rhinite allergique, d’une sinusite chronique, de polypes nasaux, ou de plusieurs de ces causes à la fois.',
     },
+    { type: 'p', text: "Les sprays antiallergiques à l’azélastine ne font pas non plus partie de ce groupe. L’azélastine est un antihistaminique : elle calme l’allergie sans resserrer les vaisseaux et ne devrait pas provoquer d’effet rebond. Certains produits l’associent à un corticoïde. Vérifiez la substance active : avec l’oxymétazoline ou la xylométazoline, la durée est limitée." },
+    { type: 'p', text: "Si le même côté reste bouché après l’arrêt du spray, une cloison déviée peut être en cause ; on discute alors d’une [septoplastie](/septoplasti)." },
     { type: 'h2', text: 'Comment le traitement est planifié' },
     {
       type: 'steps',

@@ -18,6 +18,7 @@ const post: Post = {
     bg,
     tr: {
       title: 'Yurt dışından rinoplasti: Ne kadar kalmalı, yalnız gelinir mi, eve dönünce ne olur?',
+      seoTitle: "Yurt Dışından Rinoplasti: Kaç Gün Kalmalı, Ne Zaman Uçmalı?",
       description:
         'Rinoplasti için Kırklareli’ye gelen yurt dışı hastalar için pratik bir rehber: kalış süresi, atellerin çıkarılması, yalnız seyahat, ülkenize döndükten sonraki takip ve sınıra yakın olmanın önemi.',
       readMinutes: 5,
@@ -66,6 +67,9 @@ const post: Post = {
             'Döndükten sonraki kontrol zamanlarını ve nasıl fotoğraf göndereceğinizi konuşun.',
           ],
         },
+        { type: 'h2', text: "Rinoplastiden sonra ne zaman uçabilirsiniz?" },
+        { type: 'p', text: "İngiliz sağlık servisi (NHS) ve Amerikan Plastik Cerrahlar Derneği (ASPS), yüz estetik ameliyatlarından sonra uçmadan önce 7 – 10 gün beklenmesini öneriyor; çünkü hem ameliyat hem uzun uçuş pıhtı riskini artırır. Bu yüzden dönüşü en erken 7. gün, atel çıkıp kontrol yapıldıktan sonra planlayın ve değiştirilebilir bir bilet alın. Daha önce pıhtı geçirdiyseniz, doğum kontrol hapı kullanıyorsanız ya da uçuşunuz uzunsa bunu ön görüşmede söyleyin; daha uzun kalmanızı isteyebilirim." },
+        { type: 'p', text: "Kaynak: https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery-abroad/" },
         { type: 'h2', text: 'Sık sorulan sorular' },
         { type: 'p', text: 'Ameliyattan birkaç gün sonra uçabilir miyim? İlk günler burnun en yakından izlenmesi gereken dönem. Bu yüzden dönüşü, ateller çıkarılıp son kontrol yapıldıktan sonraya, yani genellikle altıncı-yedinci güne planlamanızı öneriyorum.' },
         { type: 'p', text: 'Yanımda refakatçi olması şart mı? Şart değil; bazı hastalar yalnız geliyor. Önemli olan konaklama, ulaşım, ilaçlar ve iletişim konusunda önceden net bir plan olması.' },
@@ -74,6 +78,7 @@ const post: Post = {
     },
     en: {
       title: 'Rhinoplasty abroad: how long to stay, travelling alone, and what happens after you go home',
+      seoTitle: "Rhinoplasty Abroad: How Long to Stay and When You Can Fly",
       description:
         'A practical guide for international patients coming to Kırklareli for rhinoplasty: how long to stay, when the splints come out, travelling alone, follow-up after you return home and why distance from the border matters.',
       readMinutes: 5,
@@ -122,6 +127,9 @@ const post: Post = {
             'Discuss your follow-up schedule after you return and how to send photos.',
           ],
         },
+        { type: 'h2', text: "When can you fly after rhinoplasty?" },
+        { type: 'p', text: "The UK health service (NHS) and the American Society of Plastic Surgeons (ASPS) advise waiting 7 to 10 days before flying after cosmetic surgery of the face, because both surgery and a long flight raise the risk of blood clots. So plan your return for day 7 at the earliest, after the splint is out and I have examined you, and choose a ticket you can change. If you have had a blood clot, take the contraceptive pill or have a long flight, tell me in the consultation; I may ask you to stay longer." },
+        { type: 'p', text: "Source: https://www.nhs.uk/conditions/cosmetic-procedures/cosmetic-surgery-abroad/" },
         { type: 'h2', text: 'Frequently asked questions' },
         { type: 'p', text: 'Can I fly a few days after surgery? The first days are when the nose needs the closest follow-up. That’s why I recommend planning your return for after the splints are removed and the final check is done – usually around day six or seven.' },
         { type: 'p', text: 'Do I need someone to come with me? No; some patients come alone. What matters is having a clear plan in advance for accommodation, transport, medication and communication.' },
