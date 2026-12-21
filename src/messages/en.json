@@ -51,7 +51,8 @@
     "aboutP2": "Every patient's facial anatomy and expectations are unique. That's why my basic philosophy in treatment is to achieve \"natural-looking, breathing results tailored to you.\"",
     "moreInfo": "More Information",
     "certificateTag": "AUTHORIZATION CERTIFICATE",
-    "certificateTitle": "International Health Tourism Authorization Certificate"
+    "certificateTitle": "International Health Tourism Authorization Certificate",
+    "tuskaDesc": "The clinic has earned health tourism accreditation from TÜSKA, the Türkiye Health Care Quality and Accreditation Institute. The certificate will be published here once it is issued."
   },
   "AboutMe": {
     "tag": "About Me",
@@ -111,6 +112,7 @@
     "certTag": "Official Authorisation",
     "certTitle": "Republic of Türkiye Ministry of Health — International Health Tourism Authorisation Certificate",
     "certDesc": "Op. Dr. Murat Ayata Private Clinic is officially authorised by the Turkish Ministry of Health to accept international patients under the Regulation on International Health Tourism and Tourist Health.",
+    "tuskaDesc": "The clinic has earned health tourism accreditation from TÜSKA, the Türkiye Health Care Quality and Accreditation Institute. The certificate will be published here once it is issued.",
     "certCta": "International Patients",
     "closingTitle": "Get in touch directly",
     "closingDesc": "For questions about your treatment or to arrange a consultation, call the clinic or send us a message on WhatsApp."
@@ -301,7 +303,7 @@
     "s2Title": "Video consultation",
     "s2Desc": "We talk face to face online, evaluate your concerns and decide together whether surgery is right for you.",
     "s3Title": "Your plan and price",
-    "s3Desc": "After the consultation, you receive your personal treatment plan and package price.",
+    "s3Desc": "After the consultation, you receive a written treatment plan and your final price.",
     "s4Title": "Travel, surgery and return",
     "s4Desc": "For rhinoplasty, plan for 7 days in Türkiye. Your surgery takes place at Lüleburgaz Özel Medikent Hospital, and you fly home once the splint is removed.",
     "treatTag": "Treatments",
@@ -313,7 +315,7 @@
     "infoTag": "Practical Information",
     "infoTitle": "Good to know before you travel",
     "p1Title": "Price",
-    "p1Desc": "Your package price is shared after the online consultation, once your personal plan is clear.",
+    "p1Desc": "Standard primary rhinoplasty is €2,300. This includes pre-operative tests, surgery, anaesthesia, one night in hospital, check-ups in Türkiye and one year of online follow-up. Revision surgery or additional procedures can change the price; your final price is confirmed once your plan is clear.",
     "p2Title": "Length of stay",
     "p2Desc": "For rhinoplasty, plan for 7 days in Türkiye. The splint and nasal packing are removed on day 7.",
     "p3Title": "Accommodation and transfer",
@@ -322,10 +324,11 @@
     "p4Desc": "We communicate in English. For other languages we use translation support, so you can write to us in your own language.",
     "certTitle": "International Health Tourism Authorization Certificate",
     "certDesc": "The clinic is authorized to provide health services to international patients in Türkiye.",
+    "tuskaDesc": "The clinic has earned health tourism accreditation from TÜSKA, the Türkiye Health Care Quality and Accreditation Institute. The certificate will be published here once it is issued.",
     "faqTag": "FAQ",
     "faqTitle": "Questions from international patients",
     "f1Q": "How much does the surgery cost?",
-    "f1A": "The package price depends on your personal plan. It is shared with you after the online video consultation.",
+    "f1A": "Standard primary rhinoplasty is €2,300, including pre-operative tests, anaesthesia, one night in hospital and one year of online follow-up. Travel and accommodation are not included. For revision surgery and other operations, the price depends on your personal plan and is confirmed after the online consultation.",
     "f2Q": "Can I write in my own language?",
     "f2A": "Yes. We communicate in English, and for other languages we use translation support.",
     "f3Q": "Do I need to travel for the first consultation?",

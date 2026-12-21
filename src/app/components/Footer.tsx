@@ -1,6 +1,7 @@
 import { Link } from '@/i18n/navigation';
 import Image from 'next/image';
 import { useLocale, useTranslations } from 'next-intl';
+import { primaryContact } from '@/lib/contact';
 import styles from './Footer.module.css';
 
 export default function Footer() {
@@ -12,7 +13,7 @@ export default function Footer() {
   // Türkiye'deki hastalar Doktor Takvimi'nden, yurt dışındaki hastalar WhatsApp'tan randevu alır
   const bookingUrl = locale === 'tr'
     ? 'https://www.doktortakvimi.com/murat-ayata/kulak-burun-bogaz/kirklareli'
-    : 'https://wa.me/905553332120';
+    : primaryContact(locale).href;
   
   return (
     <footer className={styles.footer}>

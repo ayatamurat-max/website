@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import "@fontsource-variable/outfit";
+import "@fontsource-variable/inter";
 import "../globals.css";
 
 import { SITE_URL } from "@/i18n/metadata";

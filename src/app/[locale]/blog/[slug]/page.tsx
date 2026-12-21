@@ -6,6 +6,7 @@ import { Link } from '@/i18n/navigation';
 import { routing } from '@/i18n/routing';
 import { SITE_URL } from '@/i18n/metadata';
 import { CLINIC } from '@/lib/clinic';
+import { primaryContact } from '@/lib/contact';
 import { getPost, getTranslation, availableLocales, isVisibleIn, type Block } from '@/content/blog';
 import ProcedureIcon from '../../../components/ProcedureIcon';
 import styles from '../blog.module.css';
@@ -84,7 +85,7 @@ export default async function BlogPost({ params }: Params) {
   const tHeader = await getTranslations({ locale, namespace: 'Header' });
   const { t: tr, lang, isFallback } = getTranslation(post, locale);
   const fmt = new Intl.DateTimeFormat(locale, { dateStyle: 'long' });
-  const waUrl = `https://wa.me/${CLINIC.whatsapp}?text=${encodeURIComponent(t('waMessage'))}`;
+  const contact = primaryContact(locale, t('waMessage'));
 
   // İlgili işlemin adı: menüdeki/işlem sayfalarındaki başlıklardan
   let relatedTitle = '';
@@ -166,7 +167,7 @@ export default async function BlogPost({ params }: Params) {
         <div className="container">
           <h2>{t('ctaTitle')}</h2>
           <p>{t('ctaDesc')}</p>
-          <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          <a {...contact} className="btn btn-primary">
             {t('cta')}
           </a>
         </div>

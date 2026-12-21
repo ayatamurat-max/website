@@ -1,8 +1,9 @@
 import { Metadata } from 'next';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { Link } from '@/i18n/navigation';
 import { buildMetadata } from '@/i18n/metadata';
+import { primaryContact } from '@/lib/contact';
 import styles from './hakkimda.module.css';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -10,13 +11,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildMetadata(locale, 'about', '/hakkimda');
 }
 
-const WHATSAPP_URL = 'https://wa.me/905553332120';
 
 const TIMELINE_KEYS = ['born', 'school', 'medicine', 'residency', 'state', 'private', 'clinic'] as const;
 const MEMBERSHIP_KEYS = ['m1', 'm2', 'm3', 'm4'] as const;
 
 export default function Hakkimda() {
   const t = useTranslations('AboutMe');
+  const contact = primaryContact(useLocale());
   const name = useTranslations('Header')('title');
 
   return (
@@ -28,7 +29,7 @@ export default function Hakkimda() {
           <p className={styles.lead}>{t('lead')}</p>
           <div className={styles.ctaRow}>
             <Link href="/iletisim" className="btn btn-primary">{t('ctaBook')}</Link>
-            <a href={WHATSAPP_URL} className="btn btn-outline" target="_blank" rel="noopener noreferrer">
+            <a {...contact} className="btn btn-outline">
               {t('ctaWhatsapp')}
             </a>
           </div>
@@ -92,6 +93,7 @@ export default function Hakkimda() {
             <span className="section-tag">{t('certTag')}</span>
             <h2>{t('certTitle')}</h2>
             <p>{t('certDesc')}</p>
+            <p style={{ marginTop: '0.75rem' }}>{t('tuskaDesc')}</p>
             <Link href="/international-patients" className="btn btn-outline" style={{ marginTop: '1.5rem' }}>
               {t('certCta')}
             </Link>
@@ -108,7 +110,7 @@ export default function Hakkimda() {
           <p>{t('closingDesc')}</p>
           <div className={styles.ctaRow}>
             <Link href="/iletisim" className="btn btn-primary">{t('ctaBook')}</Link>
-            <a href={WHATSAPP_URL} className="btn btn-outline" style={{ color: '#fff', borderColor: 'rgba(255,255,255,0.5)' }} target="_blank" rel="noopener noreferrer">
+            <a {...contact} className="btn btn-outline" style={{ color: '#fff', borderColor: 'rgba(255,255,255,0.5)' }}>
               {t('ctaWhatsapp')}
             </a>
           </div>

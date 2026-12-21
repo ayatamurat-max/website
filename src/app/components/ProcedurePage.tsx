@@ -2,7 +2,7 @@ import { useLocale, useTranslations } from 'next-intl';
 import { breadcrumbJsonLd, faqJsonLd } from '@/lib/schema';
 import JsonLd from './JsonLd';
 import { Link } from '@/i18n/navigation';
-import { CLINIC } from '@/lib/clinic';
+import { primaryContact } from '@/lib/contact';
 import ProcedureIcon, { type ProcedureIconName } from './ProcedureIcon';
 import ConsentBand from './ConsentBand';
 import ReviewsSection from './reviews/ReviewsSection';
@@ -40,7 +40,7 @@ export default function ProcedurePage({ config }: { config: ProcedureConfig }) {
   const tRhino = useTranslations('Rhinoplasty');
   const tNav = useTranslations('Header');
   const locale = useLocale();
-  const waUrl = `https://wa.me/${CLINIC.whatsapp}?text=${encodeURIComponent(t('waMessage'))}`;
+  const contact = primaryContact(locale, t('waMessage'));
 
   const facts = collect(t, 'fact', ['Label', 'Value']);
   const who = collect(t, 'who', ['']);
@@ -65,7 +65,7 @@ export default function ProcedurePage({ config }: { config: ProcedureConfig }) {
             <h1 className={styles.heroTitle}>{t('title')}</h1>
             <p className={styles.heroIntro}>{t('intro')}</p>
             <div className={styles.heroActions}>
-              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              <a {...contact} className="btn btn-primary">
                 {c('ctaPrimary')}
               </a>
               <a href="#journey" className={`btn ${styles.btnGhost}`}>
@@ -211,7 +211,7 @@ export default function ProcedurePage({ config }: { config: ProcedureConfig }) {
         <div className={`container ${styles.finalInner}`}>
           <h2>{c('finalTitle')}</h2>
           <p>{c('finalDesc')}</p>
-          <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          <a {...contact} className="btn btn-primary">
             {c('ctaPrimary')}
           </a>
         </div>

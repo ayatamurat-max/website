@@ -2,10 +2,9 @@
 
 import Script from 'next/script';
 import { useEffect, useState } from 'react';
-import { CONSENT_KEY } from './MetaPixel';
+import { CONSENT_EVENT, CONSENT_KEY } from './MetaPixel';
 
 export const GA_MEASUREMENT_ID = 'G-H7PD9W0JYR';
-export const CONSENT_EVENT = 'cookie-consent-change';
 
 declare global {
   interface Window {
@@ -47,6 +46,8 @@ export default function GoogleAnalytics() {
         window.gtag?.('event', 'contact', { method: 'whatsapp', page_path: window.location.pathname });
       } else if (href.startsWith('tel:')) {
         window.gtag?.('event', 'contact', { method: 'phone', page_path: window.location.pathname });
+      } else if (href.startsWith('mailto:')) {
+        window.gtag?.('event', 'contact', { method: 'email', page_path: window.location.pathname });
       }
     };
     document.addEventListener('click', onClick, true);

@@ -51,7 +51,8 @@
     "aboutP2": "L'anatomie faciale et les attentes de chaque patient sont uniques. C'est pourquoi ma philosophie de base en matière de traitement est d'obtenir « des résultats naturels et respirants, adaptés à vous ».",
     "moreInfo": "Plus d'Informations",
     "certificateTag": "CERTIFICAT D'AUTORISATION",
-    "certificateTitle": "Certificat d'autorisation pour le tourisme de santé international"
+    "certificateTitle": "Certificat d'autorisation pour le tourisme de santé international",
+    "tuskaDesc": "Le cabinet a obtenu l’accréditation en tourisme de santé de TÜSKA, l’institut turc pour la qualité et l’accréditation des soins de santé. Le certificat sera publié ici dès sa délivrance."
   },
   "AboutMe": {
     "tag": "À propos",
@@ -111,6 +112,7 @@
     "certTag": "Agrément officiel",
     "certTitle": "Agrément du ministère turc de la Santé pour le tourisme médical international",
     "certDesc": "Le cabinet Op. Dr. Murat Ayata est officiellement agréé par le ministère turc de la Santé pour accueillir des patients internationaux, conformément au règlement sur le tourisme médical international et la santé des touristes.",
+    "tuskaDesc": "Le cabinet a obtenu l’accréditation en tourisme de santé de TÜSKA, l’institut turc pour la qualité et l’accréditation des soins de santé. Le certificat sera publié ici dès sa délivrance.",
     "certCta": "Patients internationaux",
     "closingTitle": "Contactez-nous directement",
     "closingDesc": "Pour toute question sur votre traitement ou pour organiser une consultation, appelez le cabinet ou écrivez-nous sur WhatsApp."
@@ -301,7 +303,7 @@
     "s2Title": "Consultation vidéo",
     "s2Desc": "Nous échangeons en face à face en ligne, évaluons votre demande et décidons ensemble si une intervention vous convient.",
     "s3Title": "Votre plan et votre tarif",
-    "s3Desc": "Après la consultation, vous recevez votre plan de traitement personnalisé et le prix du forfait.",
+    "s3Desc": "Après la consultation, vous recevez un plan de traitement écrit et votre prix définitif.",
     "s4Title": "Voyage, intervention et retour",
     "s4Desc": "Pour une rhinoplastie, prévoyez 7 jours en Turquie. L’intervention a lieu à l’hôpital Lüleburgaz Özel Medikent, et vous rentrez chez vous après le retrait de l’attelle.",
     "treatTag": "Traitements",
@@ -313,7 +315,7 @@
     "infoTag": "Informations pratiques",
     "infoTitle": "Bon à savoir avant de voyager",
     "p1Title": "Prix",
-    "p1Desc": "Le prix de votre forfait vous est communiqué après la consultation en ligne, une fois votre plan personnalisé défini.",
+    "p1Desc": "Une rhinoplastie primaire standard coûte 2 300 €. Ce prix comprend le bilan préopératoire, l’opération, l’anesthésie, une nuit d’hospitalisation, les contrôles en Turquie et un an de suivi en ligne. Une révision ou des gestes supplémentaires peuvent modifier le prix ; le prix définitif est confirmé une fois votre plan établi.",
     "p2Title": "Durée du séjour",
     "p2Desc": "Pour une rhinoplastie, prévoyez 7 jours en Turquie. L’attelle et les mèches sont retirées au 7e jour.",
     "p3Title": "Hébergement et transferts",
@@ -322,10 +324,11 @@
     "p4Desc": "Nous communiquons en anglais. Pour les autres langues, nous utilisons une aide à la traduction : vous pouvez donc nous écrire dans votre langue.",
     "certTitle": "Autorisation de tourisme médical international",
     "certDesc": "Le cabinet est autorisé à fournir des soins aux patients internationaux en Turquie.",
+    "tuskaDesc": "Le cabinet a obtenu l’accréditation en tourisme de santé de TÜSKA, l’institut turc pour la qualité et l’accréditation des soins de santé. Le certificat sera publié ici dès sa délivrance.",
     "faqTag": "FAQ",
     "faqTitle": "Questions des patients internationaux",
     "f1Q": "Combien coûte l’intervention ?",
-    "f1A": "Le prix du forfait dépend de votre plan personnalisé. Il vous est communiqué après la consultation vidéo en ligne.",
+    "f1A": "Une rhinoplastie primaire standard coûte 2 300 €, bilan préopératoire, anesthésie, une nuit d’hospitalisation et un an de suivi en ligne compris. Le voyage et l’hébergement ne sont pas inclus. Pour une révision ou une autre opération, le prix dépend de votre plan personnalisé et il est confirmé après la consultation en ligne.",
     "f2Q": "Puis-je écrire dans ma langue ?",
     "f2A": "Oui. Nous communiquons en anglais et utilisons une aide à la traduction pour les autres langues.",
     "f3Q": "Dois-je me déplacer pour la première consultation ?",

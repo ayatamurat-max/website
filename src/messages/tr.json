@@ -50,7 +50,8 @@
     "aboutP2": "Her hastanın yüz anatomisi ve beklentisi benzersizdir. Bu nedenle tedavideki temel felsefem, \"size en uygun ve nefes alan, doğal görünümlü\" sonuçlar elde etmektir.",
     "moreInfo": "Daha Fazla Bilgi",
     "certificateTag": "YETKİ BELGESİ",
-    "certificateTitle": "Uluslararası Sağlık Turizmi Yetki Belgesi"
+    "certificateTitle": "Uluslararası Sağlık Turizmi Yetki Belgesi",
+    "tuskaDesc": "Muayenehanemiz, Türkiye Sağlık Hizmetleri Kalite ve Akreditasyon Enstitüsü (TÜSKA) sağlık turizmi akreditasyonunu almıştır. Belge düzenlendiğinde burada yayımlanacaktır."
   },
   "AboutMe": {
     "tag": "Hakkımda",
@@ -110,6 +111,7 @@
     "certTag": "Resmî Yetki Belgesi",
     "certTitle": "T.C. Sağlık Bakanlığı Uluslararası Sağlık Turizmi Yetki Belgesi",
     "certDesc": "Op. Dr. Murat Ayata Muayenehanesi, Uluslararası Sağlık Turizmi ve Turistin Sağlığı Hakkında Yönetmelik kapsamında T.C. Sağlık Bakanlığı tarafından uluslararası hasta kabulü için yetkilendirilmiştir.",
+    "tuskaDesc": "Muayenehanemiz, Türkiye Sağlık Hizmetleri Kalite ve Akreditasyon Enstitüsü (TÜSKA) sağlık turizmi akreditasyonunu almıştır. Belge düzenlendiğinde burada yayımlanacaktır.",
     "certCta": "Yurt Dışından Gelen Hastalar",
     "closingTitle": "Randevu için doğrudan ulaşın",
     "closingDesc": "Sorularınız ve tedavi süreci hakkında bilgi almak için muayenehanemizi arayabilir ya da WhatsApp üzerinden yazabilirsiniz."
@@ -319,6 +321,7 @@
     "p4Desc": "İngilizce iletişim kuruyoruz. Diğer diller için çeviri desteği kullanıyoruz; bize kendi dilinizde yazabilirsiniz.",
     "certTitle": "Uluslararası Sağlık Turizmi Yetki Belgesi",
     "certDesc": "Muayenehanemiz, Türkiye’de uluslararası hastalara sağlık hizmeti sunma yetkisine sahiptir.",
+    "tuskaDesc": "Muayenehanemiz, Türkiye Sağlık Hizmetleri Kalite ve Akreditasyon Enstitüsü (TÜSKA) sağlık turizmi akreditasyonunu almıştır. Belge düzenlendiğinde burada yayımlanacaktır.",
     "faqTag": "SSS",
     "faqTitle": "Yurt dışından gelen hastaların soruları",
     "f1Q": "Ameliyatın ücreti ne kadar?",

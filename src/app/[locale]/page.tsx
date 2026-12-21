@@ -193,6 +193,7 @@ export default function Home() {
                   className={styles.healthLogo}
                 />
               </div>
+              <p style={{ maxWidth: '680px', margin: '1.5rem auto 0', color: 'var(--color-text-light)', lineHeight: 1.7 }}>{t('tuskaDesc')}</p>
               <Link href="/international-patients" className="btn btn-outline" style={{ marginTop: '2rem' }}>
                 {tNav('international')} →
               </Link>

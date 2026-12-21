@@ -2,7 +2,8 @@ import { Metadata } from 'next';
 import { buildMetadata } from '@/i18n/metadata';
 import DoktorTakvimiWidget from '../../components/DoktorTakvimiWidget';
 import ReviewsBadge from '../../components/reviews/ReviewsBadge';
-import { MAPS_EMBED_URL, MAPS_LINK_URL } from '@/lib/clinic';
+import { CLINIC, MAPS_EMBED_URL, MAPS_LINK_URL } from '@/lib/clinic';
+import { emailUrl, usesEmailFirst } from '@/lib/contact';
 import { useLocale, useTranslations } from 'next-intl';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -56,6 +57,21 @@ export default function Iletisim() {
               </a>
             </div>
           </div>
+
+          {/* Rusça: WhatsApp Rusya'da engelli olduğu için e-posta ilk sırada */}
+          {usesEmailFirst(locale) && (
+          <div style={{ order: -1, display: 'flex', alignItems: 'flex-start', gap: '1.5rem', padding: '2rem', backgroundColor: 'white', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-sm)' }}>
+            <div style={{ width: '50px', height: '50px', backgroundColor: 'var(--color-primary-light)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'var(--color-accent)', flexShrink: 0, fontWeight: 'bold' }}>✉️</div>
+            <div style={{ width: '100%' }}>
+              <h3 style={{ marginBottom: '0.5rem' }}>{t('emailTitle')}</h3>
+              <p style={{ color: 'var(--color-text-light)', lineHeight: '1.6', marginBottom: '1rem' }}>{t('emailDesc')}</p>
+              <p style={{ marginBottom: '1.25rem' }}>
+                <a href={emailUrl()} style={{ color: 'var(--color-primary)', fontWeight: 'bold', textDecoration: 'none' }}>{CLINIC.email}</a>
+              </p>
+              <a href={emailUrl()} className="btn btn-primary">{t('emailCta')}</a>
+            </div>
+          </div>
+          )}
 
           {/* WhatsApp ve telefon: tüm dillerde görünür */}
           <div style={{ display: 'flex', alignItems: 'flex-start', gap: '1.5rem', padding: '2rem', backgroundColor: 'white', borderRadius: 'var(--radius-lg)', boxShadow: 'var(--shadow-sm)' }}>

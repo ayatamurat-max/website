@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { buildMetadata } from '@/i18n/metadata';
+import { primaryContact } from '@/lib/contact';
 import { Link } from '@/i18n/navigation';
 import ProcedureIcon, { type ProcedureIconName } from '../../components/ProcedureIcon';
 // Rinoplasti sayfasıyla aynı görsel dil
@@ -15,12 +16,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildMetadata(locale, 'inter', '/international-patients');
 }
 
-const WHATSAPP_NUMBER = '905553332120';
-
 export default function InternationalPatients() {
   const t = useTranslations('International');
   const tRhino = useTranslations('Rhinoplasty');
-  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t('waMessage'))}`;
+  const locale = useLocale();
+  const contact = primaryContact(locale, t('waMessage'));
 
   const why = [1, 2, 3, 4].map((n) => ({ title: t(`w${n}Title`), desc: t(`w${n}Desc`) }));
   const steps = [1, 2, 3, 4].map((n) => ({ title: t(`s${n}Title`), desc: t(`s${n}Desc`) }));
@@ -41,7 +41,7 @@ export default function InternationalPatients() {
             <h1 className={styles.heroTitle}>{t('title')}</h1>
             <p className={styles.heroIntro}>{t('intro')}</p>
             <div className={styles.heroActions}>
-              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              <a {...contact} className="btn btn-primary">
                 {t('ctaPrimary')}
               </a>
               <a href="#steps" className={`btn ${styles.btnGhost}`}>
@@ -159,6 +159,7 @@ export default function InternationalPatients() {
             <div>
               <h3>{t('certTitle')}</h3>
               <p>{t('certDesc')}</p>
+              <p style={{ marginTop: '0.75rem' }}>{t('tuskaDesc')}</p>
               <Image src="/images/health-turkiye-logo.png" alt="Health Türkiye" width={140} height={78} className={own.certLogo} />
             </div>
           </div>
@@ -188,7 +189,7 @@ export default function InternationalPatients() {
         <div className={`container ${styles.finalInner}`}>
           <h2>{t('finalTitle')}</h2>
           <p>{t('finalDesc')}</p>
-          <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          <a {...contact} className="btn btn-primary">
             {t('ctaPrimary')}
           </a>
         </div>

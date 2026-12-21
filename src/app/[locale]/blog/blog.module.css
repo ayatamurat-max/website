@@ -151,9 +151,11 @@
 }
 
 .article {
-  max-width: 720px;
+  /* 720px metin sütunu + .container kenar boşlukları (telefonda metin ekran kenarına yapışmasın) */
+  max-width: calc(720px + 2 * var(--spacing-md));
   margin: 0 auto;
-  padding: 3.5rem 0 2rem;
+  padding-top: 3.5rem;
+  padding-bottom: 2rem;
 }
 
 .note {

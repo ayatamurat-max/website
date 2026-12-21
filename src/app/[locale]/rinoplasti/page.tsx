@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { useLocale, useTranslations } from 'next-intl';
 import { buildMetadata } from '@/i18n/metadata';
+import { primaryContact } from '@/lib/contact';
 import { breadcrumbJsonLd, faqJsonLd } from '@/lib/schema';
 import JsonLd from '../../components/JsonLd';
 import ProcedureIcon from '../../components/ProcedureIcon';
@@ -13,13 +14,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return buildMetadata(locale, 'rhino', '/rinoplasti');
 }
 
-const WHATSAPP_NUMBER = '905553332120';
-
 export default function Rinoplasti() {
   const t = useTranslations('Rhinoplasty');
   const tNav = useTranslations('Header');
   const locale = useLocale();
-  const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t('waMessage'))}`;
+  const contact = primaryContact(locale, t('waMessage'));
 
   // Ameliyat sayısı yalnızca yabancı dillerde gösterilir (Türkçe tanıtım mevzuatı gereği gizli)
   const stats = [
@@ -50,7 +49,7 @@ export default function Rinoplasti() {
             <h1 className={styles.heroTitle}>{t('title')}</h1>
             <p className={styles.heroIntro}>{t('intro')}</p>
             <div className={styles.heroActions}>
-              <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              <a {...contact} className="btn btn-primary">
                 {t('ctaPrimary')}
               </a>
               <a href="#journey" className={`btn ${styles.btnGhost}`}>
@@ -183,7 +182,7 @@ export default function Rinoplasti() {
         <div className={`container ${styles.finalInner}`}>
           <h2>{t('finalTitle')}</h2>
           <p>{t('finalDesc')}</p>
-          <a href={waUrl} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          <a {...contact} className="btn btn-primary">
             {t('ctaPrimary')}
           </a>
         </div>

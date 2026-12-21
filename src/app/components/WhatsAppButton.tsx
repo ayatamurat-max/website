@@ -1,16 +1,30 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { emailUrl, usesEmailFirst, whatsappUrl } from '@/lib/contact';
 import styles from './WhatsAppButton.module.css';
 
 export default function WhatsAppButton() {
   const t = useTranslations('Contact');
-  const phoneNumber = '905553332120';
-  const whatsappUrl = `https://wa.me/${phoneNumber}`;
+  const locale = useLocale();
+
+  // Rusça sayfalarda yüzen düğme e-posta açar (WhatsApp Rusya'da engelli)
+  if (usesEmailFirst(locale)) {
+    return (
+      <a href={emailUrl()} className={`${styles.whatsappFloat} ${styles.emailFloat}`} aria-label={t('emailCta')}>
+        <div className={styles.iconWrapper}>
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2" />
+            <path d="M3.5 7 L12 13 L20.5 7" />
+          </svg>
+        </div>
+      </a>
+    );
+  }
 
   return (
     <a 
-      href={whatsappUrl} 
+      href={whatsappUrl()} 
       target="_blank" 
       rel="noopener noreferrer" 
       className={styles.whatsappFloat}

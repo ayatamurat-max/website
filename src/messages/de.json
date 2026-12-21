@@ -51,7 +51,8 @@
     "aboutP2": "Die Gesichtsanatomie und Erwartungen jedes Patienten sind einzigartig. Daher ist meine grundlegende Behandlungsphilosophie, 'natürlich aussehende, atmende Ergebnisse zu erzielen, die auf Sie zugeschnitten sind'.",
     "moreInfo": "Mehr Informationen",
     "certificateTag": "AUTORISIERUNGSZERTIFIKAT",
-    "certificateTitle": "Internationales Gesundheitstourismus-Autorisierungszertifikat"
+    "certificateTitle": "Internationales Gesundheitstourismus-Autorisierungszertifikat",
+    "tuskaDesc": "Die Praxis hat die Akkreditierung für Gesundheitstourismus von TÜSKA erhalten, dem türkischen Institut für Qualität und Akkreditierung im Gesundheitswesen. Das Zertifikat wird hier veröffentlicht, sobald es ausgestellt ist."
   },
   "AboutMe": {
     "tag": "Über mich",
@@ -111,6 +112,7 @@
     "certTag": "Offizielle Zulassung",
     "certTitle": "Zulassung des türkischen Gesundheitsministeriums für internationalen Gesundheitstourismus",
     "certDesc": "Die Praxis Op. Dr. Murat Ayata ist vom türkischen Gesundheitsministerium gemäß der Verordnung über internationalen Gesundheitstourismus und Touristengesundheit offiziell zur Behandlung internationaler Patienten zugelassen.",
+    "tuskaDesc": "Die Praxis hat die Akkreditierung für Gesundheitstourismus von TÜSKA erhalten, dem türkischen Institut für Qualität und Akkreditierung im Gesundheitswesen. Das Zertifikat wird hier veröffentlicht, sobald es ausgestellt ist.",
     "certCta": "Internationale Patienten",
     "closingTitle": "Kontaktieren Sie uns direkt",
     "closingDesc": "Für Fragen zur Behandlung oder zur Terminvereinbarung rufen Sie die Praxis an oder schreiben Sie uns per WhatsApp."
@@ -301,7 +303,7 @@
     "s2Title": "Videoberatung",
     "s2Desc": "Wir sprechen online von Angesicht zu Angesicht, beurteilen Ihr Anliegen und entscheiden gemeinsam, ob eine Operation für Sie sinnvoll ist.",
     "s3Title": "Ihr Plan und Preis",
-    "s3Desc": "Nach der Beratung erhalten Sie Ihren persönlichen Behandlungsplan und den Paketpreis.",
+    "s3Desc": "Nach der Beratung erhalten Sie einen schriftlichen Behandlungsplan und Ihren endgültigen Preis.",
     "s4Title": "Reise, Operation und Rückkehr",
     "s4Desc": "Für eine Rhinoplastik planen Sie 7 Tage in der Türkei ein. Die Operation findet im Krankenhaus Lüleburgaz Özel Medikent statt; nach Entfernung der Schiene fliegen Sie nach Hause.",
     "treatTag": "Behandlungen",
@@ -313,7 +315,7 @@
     "infoTag": "Praktische Informationen",
     "infoTitle": "Gut zu wissen vor Ihrer Reise",
     "p1Title": "Preis",
-    "p1Desc": "Ihr Paketpreis wird nach der Online-Beratung mitgeteilt, sobald Ihr persönlicher Plan feststeht.",
+    "p1Desc": "Eine standardmäßige primäre Rhinoplastik kostet 2.300 €. Darin enthalten sind Voruntersuchungen, Operation, Narkose, eine Nacht im Krankenhaus, die Kontrollen in der Türkei und ein Jahr Online-Nachsorge. Revisionen oder zusätzliche Eingriffe können den Preis ändern; der endgültige Preis wird bestätigt, sobald Ihr Plan feststeht.",
     "p2Title": "Aufenthaltsdauer",
     "p2Desc": "Für eine Rhinoplastik planen Sie 7 Tage in der Türkei ein. Schiene und Tamponade werden am 7. Tag entfernt.",
     "p3Title": "Unterkunft und Transfer",
@@ -322,10 +324,11 @@
     "p4Desc": "Wir kommunizieren auf Englisch. Für andere Sprachen nutzen wir Übersetzungshilfen, sodass Sie uns in Ihrer eigenen Sprache schreiben können.",
     "certTitle": "Zulassung für internationalen Gesundheitstourismus",
     "certDesc": "Die Praxis ist berechtigt, in der Türkei Gesundheitsleistungen für internationale Patienten zu erbringen.",
+    "tuskaDesc": "Die Praxis hat die Akkreditierung für Gesundheitstourismus von TÜSKA erhalten, dem türkischen Institut für Qualität und Akkreditierung im Gesundheitswesen. Das Zertifikat wird hier veröffentlicht, sobald es ausgestellt ist.",
     "faqTag": "FAQ",
     "faqTitle": "Fragen internationaler Patienten",
     "f1Q": "Was kostet die Operation?",
-    "f1A": "Der Paketpreis richtet sich nach Ihrem persönlichen Plan und wird Ihnen nach der Online-Videoberatung mitgeteilt.",
+    "f1A": "Eine standardmäßige primäre Rhinoplastik kostet 2.300 €, inklusive Voruntersuchungen, Narkose, einer Nacht im Krankenhaus und einem Jahr Online-Nachsorge. Reise und Unterkunft sind nicht enthalten. Bei Revisionen und anderen Operationen richtet sich der Preis nach Ihrem persönlichen Plan und wird nach der Online-Beratung bestätigt.",
     "f2Q": "Kann ich in meiner eigenen Sprache schreiben?",
     "f2A": "Ja. Wir kommunizieren auf Englisch und nutzen für andere Sprachen Übersetzungshilfen.",
     "f3Q": "Muss ich für das Erstgespräch anreisen?",
