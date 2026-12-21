@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-21",
   "sources": {
     "google": {
       "rating": 5,
@@ -7,10 +7,64 @@
     },
     "doktortakvimi": {
       "rating": 5,
-      "count": 30
+      "count": 34
     }
   },
   "reviews": [
+    {
+      "id": "dt-2026-12-21-1",
+      "source": "doktortakvimi",
+      "author": "bu...",
+      "rating": 5,
+      "date": "2026-12-21",
+      "lang": "tr",
+      "tags": [],
+      "hash": "6a8d651cc78d5eac",
+      "text": {
+        "en": "A very successful doctor in his profession, a doctor whose care and attention we were very pleased with. We recommend him to everyone",
+        "ru": "Очень успешный в своей профессии врач, его вниманием и заботой мы остались очень довольны. Рекомендуем всем",
+        "de": "Ein in seinem Beruf sehr erfolgreicher Arzt, mit dessen Aufmerksamkeit und Fürsorge wir sehr zufrieden waren. Wir empfehlen ihn allen",
+        "fr": "Un médecin très compétent dans son métier, dont l'attention et la prévenance nous ont beaucoup satisfaits. Nous le recommandons à tout le monde",
+        "bg": "Много успешен в професията си лекар, от чието внимание и грижа останахме много доволни. Препоръчваме го на всички",
+        "tr": "mesleğinde cok basarili bir hekim ilgi alakasimdan cok memnun kaldiğimiz bir hekim herkeze tavsiye ederiz"
+      }
+    },
+    {
+      "id": "dt-2026-12-14-1",
+      "source": "doktortakvimi",
+      "author": "b....ç",
+      "rating": 5,
+      "date": "2026-12-14",
+      "lang": "tr",
+      "tags": [],
+      "hash": "b7dc957d293f767c",
+      "text": {
+        "en": "The doctor was very attentive and gave clear explanations. A meticulous and polite doctor.",
+        "ru": "Доктор очень внимательный, дал понятные разъяснения. Скрупулёзный в своей работе и вежливый врач.",
+        "de": "Der Arzt war sehr aufmerksam und hat alles verständlich erklärt. Ein in seiner Arbeit gewissenhafter und höflicher Arzt.",
+        "fr": "Le docteur a été très attentif et a donné des explications claires. Un médecin minutieux dans son travail et courtois.",
+        "bg": "Докторът беше много внимателен и даде ясни обяснения. Прецизен в работата си и любезен лекар.",
+        "tr": "Doktor oldukça ilgili, açıklayıcı bilgiler verdi. İşinde titiz ve kibar bir doktor."
+      }
+    },
+    {
+      "id": "dt-2026-11-26-1",
+      "source": "doktortakvimi",
+      "author": "m.....",
+      "rating": 5,
+      "date": "2026-11-26",
+      "lang": "tr",
+      "tags": [],
+      "hash": "c4a7240a2a033367",
+      "text": {
+        "en": "He put an end to all our worries. He explained things very well. Very attentive",
+        "ru": "Он развеял все наши тревоги. Очень хорошо всё объяснил. Очень внимательный",
+        "de": "Er hat uns alle Sorgen genommen. Er hat alles sehr gut erklärt. Sehr aufmerksam",
+        "fr": "Il a dissipé toutes nos inquiétudes. Il a très bien expliqué. Très attentif",
+        "bg": "Разсея всичките ни притеснения. Обясни много добре. Много внимателен",
+        "tr": "Tüm endişlerimizi bitirdi.Gayet iyi açıklama yaptı.çok ilgili"
+      }
+    },
     {
       "id": "g-AbFvOqmCx8vpebwpUEc7TmnsATKp-cUr_xMJllX_nmQ9FSVMRuSkprqzEpXp9F3K-LYd-E-0ISGG",
       "source": "google",

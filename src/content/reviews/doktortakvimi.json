@@ -1,8 +1,29 @@
 {
   "_note": "Doktor Takvimi'nin herkese açık bir API'si yok. Yeni yorumları buraya ekleyin (Türkçe, olduğu gibi); günlük iş çevirip siteye yansıtır. id benzersiz olmalı (ör. dt-2026-10-27-1).",
   "rating": 5,
-  "count": 30,
+  "count": 34,
   "reviews": [
+    {
+      "id": "dt-2026-12-21-1",
+      "author": "bu...",
+      "rating": 5,
+      "date": "2026-12-21",
+      "text": "mesleğinde cok basarili bir hekim ilgi alakasimdan cok memnun kaldiğimiz bir hekim herkeze tavsiye ederiz"
+    },
+    {
+      "id": "dt-2026-12-14-1",
+      "author": "b....ç",
+      "rating": 5,
+      "date": "2026-12-14",
+      "text": "Doktor oldukça ilgili, açıklayıcı bilgiler verdi. İşinde titiz ve kibar bir doktor."
+    },
+    {
+      "id": "dt-2026-11-26-1",
+      "author": "m.....",
+      "rating": 5,
+      "date": "2026-11-26",
+      "text": "Tüm endişlerimizi bitirdi.Gayet iyi açıklama yaptı.çok ilgili"
+    },
     {
       "id": "dt-2026-06-23-1",
       "author": "ay...",
