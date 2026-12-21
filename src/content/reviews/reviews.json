@@ -48,6 +48,24 @@
       }
     },
     {
+      "id": "dt-2026-12-07-1",
+      "source": "doktortakvimi",
+      "author": "se...",
+      "rating": 5,
+      "date": "2026-12-07",
+      "lang": "tr",
+      "tags": [],
+      "hash": "9d7c575b52a72912",
+      "text": {
+        "en": "I was very pleased with the sensitivity he showed to professional ethics during the examination, his communication with the patient and his approach to keeping me informed. He answered all the questions I had in mind patiently and clearly. A doctor who inspires trust with an approach that takes the patient's concerns seriously and respects professional and human values.",
+        "ru": "Меня очень порадовали его внимательное отношение к профессиональной этике во время приёма, общение с пациентом и подход к информированию. Он терпеливо и ясно ответил на все мои вопросы. Врач, который внушает доверие своим подходом: ему важны тревоги пациента, он бережно относится к профессиональным и человеческим ценностям.",
+        "de": "Sein sensibler Umgang mit den berufsethischen Werten während der Untersuchung, seine Kommunikation mit dem Patienten und seine Art zu informieren haben mich sehr zufriedengestellt. Er hat alle meine Fragen geduldig und klar beantwortet. Ein Arzt, der Vertrauen schafft, weil er die Sorgen des Patienten ernst nimmt und auf berufliche und menschliche Werte achtet.",
+        "fr": "J'ai été très satisfait de l'importance qu'il accorde à l'éthique professionnelle pendant la consultation, de sa communication avec le patient et de sa façon d'informer. Il a répondu avec patience et clarté à toutes les questions que je me posais. Un médecin qui inspire confiance par son approche, attentive aux inquiétudes du patient et soucieuse des valeurs professionnelles et humaines.",
+        "bg": "Останах много доволен от отношението му към професионалната етика по време на прегледа, от общуването му с пациента и от подхода му към информирането. Отговори търпеливо и ясно на всички въпроси, които имах. Лекар, който вдъхва доверие с подхода си: отнася се сериозно към притесненията на пациента и държи на професионалните и човешките ценности.",
+        "tr": "Muayene sürecinde mesleki etik değerlere gösterdiği hassasiyet, hasta ile iletişimi ve bilgilendirme konusundaki yaklaşımı beni oldukça memnun etti. Aklımdaki tüm soruları sabırla ve açıklıkla yanıtladı. Hastanın kaygılarını önemseyen, mesleki ve insani değerlere özen gösteren yaklaşımıyla güven veren bir hekim."
+      }
+    },
+    {
       "id": "dt-2026-11-26-1",
       "source": "doktortakvimi",
       "author": "m.....",
