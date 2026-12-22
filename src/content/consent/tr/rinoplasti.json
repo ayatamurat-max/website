@@ -1,5 +1,9 @@
 {
  "code": "01",
+ "meta": {
+  "date": "22.12.2026",
+  "rev": "01"
+ },
  "type": "surgical",
  "aesthetic": true,
  "title": "Rinoplasti",
@@ -13,7 +17,7 @@
  ],
  "procedure_steps": [
   "**Kesi:** Kapalı teknikte tüm kesiler burnun içindedir ve dışarıdan iz kalmaz. Açık teknikte ek olarak burun delikleri arasındaki ince köprüye (kolumella) yaklaşık 4–5 mm'lik küçük bir kesi yapılır; bu iz zamanla genellikle belirsizleşir.",
-  "**Burun iskeletinin şekillendirilmesi:** Cilt ve yumuşak dokular nazikçe kaldırılır. Kemer varsa kemik ve kıkırdaktan alınır veya kemer koruyucu tekniklerle düzeltilir. Burun ucu kıkırdakları dikişlerle yeniden şekillendirilir.",
+  "**Burun iskeletinin şekillendirilmesi:** Cilt ve yumuşak dokular nazikçe kaldırılır. Kemer varsa kemik ve kıkırdaktan alınır. Burun ucu kıkırdakları dikişlerle yeniden şekillendirilir.",
   "**Kemiklerin daraltılması/düzeltilmesi (osteotomi):** Geniş veya eğri burun kemiklerini daraltmak ve düzeltmek gerekiyorsa kontrollü kemik kesileri yapılır. Bu adım morarma ve şişlik ihtimalini artırabilir.",
   "**Destek ve greftler:** Burnun uzun vadede şeklini koruması ve nefes yolunun açık kalması için gerekirse kıkırdak destekleri (greft) kullanılır. Kıkırdak öncelikle burun içinden (septumdan) alınır; yetmezse kulak veya kaburga kıkırdağı kullanılabilir. Bu durum ameliyattan önce sizinle konuşulur.",
   "**Fonksiyonel düzeltme:** Gerekliyse burun orta bölmesi (septum) düzeltilir ve konkalar küçültülür.",

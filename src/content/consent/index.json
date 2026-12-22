@@ -13,27 +13,27 @@
    "pdf": {
     "tr": {
      "pages": 8,
-     "kb": 197
+     "kb": 198
     },
     "en": {
      "pages": 8,
-     "kb": 196
+     "kb": 198
     },
     "bg": {
      "pages": 9,
-     "kb": 236
+     "kb": 238
     },
     "ru": {
      "pages": 9,
-     "kb": 240
+     "kb": 242
     },
     "de": {
      "pages": 9,
-     "kb": 212
+     "kb": 214
     },
     "fr": {
      "pages": 9,
-     "kb": 210
+     "kb": 212
     }
    },
    "type": "surgical",

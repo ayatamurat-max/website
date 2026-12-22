@@ -7,6 +7,8 @@ export type RiskItem = { name: string; text: string };
 
 export type ConsentForm = {
   code: string;
+  /** Form kendi başına revize edildiyse; yoksa ortak tarih/revizyon geçerlidir */
+  meta?: { date: string; rev: string };
   type: 'surgical' | 'office';
   aesthetic: boolean;
   title: string;

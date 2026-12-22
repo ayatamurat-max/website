@@ -1,4 +1,7 @@
 code: "01"
+meta:
+  date: "22.12.2026"
+  rev: "01"
 type: surgical
 aesthetic: true
 title: "Rhinoplastie"
@@ -22,7 +25,7 @@ procedure_intro:
   - "L'opération est réalisée sous anesthésie générale, au bloc opératoire. Avant l'intervention, votre nez est examiné et photographié, et un plan est établi avec vous."
 procedure_steps:
   - "**Incision :** Avec la technique fermée, toutes les incisions se trouvent à l'intérieur du nez et aucune cicatrice n'est visible de l'extérieur. Avec la technique ouverte, une petite incision d'environ 4–5 mm est également pratiquée sur le fin pont de peau situé entre les narines (la columelle) ; cette cicatrice devient généralement à peine perceptible avec le temps."
-  - "**Remodelage de la charpente du nez :** La peau et les tissus mous sont délicatement décollés. S'il existe une bosse, elle est réduite aux dépens de l'os et du cartilage, ou corrigée par des techniques de préservation du dos du nez. Les cartilages de la pointe sont remodelés à l'aide de points de suture."
+  - "**Remodelage de la charpente du nez :** La peau et les tissus mous sont délicatement décollés. S'il existe une bosse, elle est réduite aux dépens de l'os et du cartilage. Les cartilages de la pointe sont remodelés à l'aide de points de suture."
   - "**Rétrécissement/redressement des os (ostéotomie) :** S'il faut rétrécir ou redresser des os du nez larges ou déviés, des coupes osseuses contrôlées sont réalisées. Cette étape peut augmenter le risque d'ecchymoses et de gonflement."
   - "**Soutien et greffons :** Pour aider le nez à garder sa forme à long terme et maintenir les voies respiratoires ouvertes, des soutiens cartilagineux (greffons) sont utilisés si nécessaire. Le cartilage est prélevé en priorité à l'intérieur du nez (sur la cloison) ; s'il ne suffit pas, du cartilage d'oreille ou de côte peut être utilisé. Ce point sera discuté avec vous avant l'opération."
   - "**Correction fonctionnelle :** Si nécessaire, la paroi centrale du nez (cloison nasale) est redressée et les cornets sont réduits."

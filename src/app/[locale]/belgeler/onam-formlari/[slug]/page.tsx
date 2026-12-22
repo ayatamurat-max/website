@@ -224,7 +224,7 @@ export default async function ConsentFormPage({ params }: Params) {
           <h1>{f.title}</h1>
           {f.alt_name && <p className={styles.altName}>{md(f.alt_name)}</p>}
           <p className={styles.issued}>
-            {t('issued', { date: c.meta.date, rev: c.meta.rev })} · {L.doc_no}: ONM-{f.code}-{locale.toUpperCase()}
+            {t('issued', f.meta ?? c.meta)} · {L.doc_no}: ONM-{f.code}-{locale.toUpperCase()}
           </p>
           <ConsentActions pdfUrl={pdfUrl} fileName={pdfName} downloadLabel={t('downloadPdf')} printLabel={t('print')} meta={pdfMeta} />
         </div>

@@ -21,3 +21,4 @@ python3 tools/onam/publish.py tr botoks    # yalnızca bir dil / form
 
 Bu komut PDF'leri `public/belgeler/onam/<dil>/` altına, sitede okunan metinleri `src/content/consent/` altına yazar.
 Revizyonda `common.*.yaml` içindeki `meta.date` ve `meta.rev` değerlerini güncellemeyi unutmayın.
+Yalnızca bir form değiştiyse o formun yaml dosyasına kendi `meta.date` / `meta.rev` değerlerini yazın (örnek: `01_Rinoplasti`); diğer formların revizyonu değişmez.

@@ -1,4 +1,7 @@
 code: "01"
+meta:
+  date: "22.12.2026"
+  rev: "01"
 type: surgical
 aesthetic: true
 title: "Rhinoplasty"
@@ -22,7 +25,7 @@ procedure_intro:
   - "The operation is performed under general anaesthesia in an operating theatre. Before surgery your nose is examined and photographed, and a plan is made together with you."
 procedure_steps:
   - "**Incision:** In the closed technique all incisions are inside the nose and no scar is visible from outside. In the open technique a small incision of about 4–5 mm is also made across the thin bridge of skin between the nostrils (the columella); this scar usually becomes barely noticeable over time."
-  - "**Reshaping the nasal framework:** The skin and soft tissues are gently lifted. If there is a hump, it is reduced from the bone and cartilage or corrected with hump-preserving techniques. The tip cartilages are reshaped with stitches."
+  - "**Reshaping the nasal framework:** The skin and soft tissues are gently lifted. If there is a hump, it is reduced from the bone and cartilage. The tip cartilages are reshaped with stitches."
   - "**Narrowing/straightening the bones (osteotomy):** If wide or crooked nasal bones need to be narrowed or straightened, controlled cuts are made in the bone. This step may increase the chance of bruising and swelling."
   - "**Support and grafts:** To help the nose keep its shape in the long term and keep the airway open, cartilage supports (grafts) are used if needed. Cartilage is taken first from inside the nose (the septum); if this is not enough, ear or rib cartilage may be used. This will be discussed with you before the operation."
   - "**Functional correction:** If necessary, the central wall of the nose (septum) is straightened and the turbinates are reduced."

@@ -53,6 +53,7 @@ def field_row(label, options=None, blank=True, wide=False):
 
 
 def render(proc, c, lang):
+    c = {**c, "meta": {**c["meta"], **proc.get("meta", {})}}  # formun kendi revizyonu varsa o yazılır
     L = c["labels"]
     cl = c["clinic"]
     is_surg = proc.get("type", "surgical") == "surgical"
