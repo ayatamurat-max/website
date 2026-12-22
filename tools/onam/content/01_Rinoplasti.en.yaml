@@ -1,7 +1,7 @@
 code: "01"
 meta:
   date: "22.12.2026"
-  rev: "01"
+  rev: "02"
 type: surgical
 aesthetic: true
 title: "Rhinoplasty"
@@ -121,7 +121,7 @@ risks:
 emergency:
   - "**Nosebleed that does not stop or is very heavy** despite a few minutes of pressure and ice"
   - "**Increasing nasal blockage, severe pain and swelling of the nose** in the days after surgery (may be a sign of a septal haematoma/abscess)"
-  - "**Fever above 38.5 °C**, increasing pain, redness or foul-smelling discharge from the nose"
+  - "**Fever of 38 °C or more**, increasing pain, redness or foul-smelling discharge from the nose"
   - "**Sudden high fever, skin rash, dizziness or weakness** while packs are in place"
   - "**Clear, watery discharge** from the nose, especially if it increases when you lean forward; or severe headache and neck stiffness"
   - "**Blurred or double vision**, or rapidly increasing swelling and pain around the eye"

@@ -1,7 +1,7 @@
 code: "01"
 meta:
   date: "22.12.2026"
-  rev: "01"
+  rev: "02"
 type: surgical
 aesthetic: true
 title: "Rhinoplastik"
@@ -121,7 +121,7 @@ risks:
 emergency:
   - "**Nasenbluten, das nicht aufhört oder sehr stark ist**, obwohl Sie einige Minuten lang Druck ausgeübt und Eis aufgelegt haben"
   - "**Zunehmende Nasenatmungsbehinderung, starke Schmerzen und Schwellung der Nase** in den Tagen nach der Operation (kann ein Zeichen für ein Septumhämatom/einen Septumabszess sein)"
-  - "**Fieber über 38,5 °C**, zunehmende Schmerzen, Rötung oder übel riechende Absonderung aus der Nase"
+  - "**Fieber ab 38 °C**, zunehmende Schmerzen, Rötung oder übel riechende Absonderung aus der Nase"
   - "**Plötzliches hohes Fieber, Hautausschlag, Schwindel oder Schwäche**, während Tamponaden in der Nase liegen"
   - "**Klare, wässrige Absonderung** aus der Nase, besonders wenn sie beim Vorbeugen zunimmt; oder starke Kopfschmerzen und Nackensteifigkeit"
   - "**Verschwommenes Sehen oder Doppelbilder** oder rasch zunehmende Schwellung und Schmerzen um das Auge"

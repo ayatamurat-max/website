@@ -1,7 +1,7 @@
 code: "01"
 meta:
   date: "22.12.2026"
-  rev: "01"
+  rev: "02"
 type: surgical
 aesthetic: true
 title: "Rinoplasti"
@@ -121,7 +121,7 @@ risks:
 emergency:
   - "Birkaç dakikalık baskıya ve buz uygulamasına rağmen **durmayan veya çok yoğun burun kanaması**"
   - "Ameliyattan sonraki günlerde **artan burun tıkanıklığı, burunda şiddetli ağrı ve şişlik** (septum hematomu/apsesi belirtisi olabilir)"
-  - "**38,5 °C üzerinde ateş**, burunda giderek artan ağrı, kızarıklık veya kötü kokulu akıntı"
+  - "**38 °C ve üzeri ateş**, burunda giderek artan ağrı, kızarıklık veya kötü kokulu akıntı"
   - "Tampon varken **ani yüksek ateş, ciltte döküntü, baş dönmesi veya halsizlik**"
   - "Burundan, özellikle öne eğilince artan **berrak, sulu akıntı** veya şiddetli baş ağrısı, ense sertliği"
   - "**Görmede bulanıklık, çift görme** veya göz çevresinde hızla artan şişlik ve ağrı"

@@ -1,7 +1,7 @@
 code: "01"
 meta:
   date: "22.12.2026"
-  rev: "01"
+  rev: "02"
 type: surgical
 aesthetic: true
 title: "Rhinoplastie"
@@ -121,7 +121,7 @@ risks:
 emergency:
   - "**Saignement de nez qui ne s'arrête pas ou très abondant** malgré quelques minutes de compression et l'application de glace"
   - "**Obstruction nasale croissante, douleur intense et gonflement du nez** dans les jours suivant l'opération (peut être le signe d'un hématome/abcès de la cloison)"
-  - "**Fièvre supérieure à 38,5 °C**, douleur croissante, rougeur ou écoulement nasal malodorant"
+  - "**Fièvre de 38 °C ou plus**, douleur croissante, rougeur ou écoulement nasal malodorant"
   - "**Forte fièvre soudaine, éruption cutanée, vertiges ou grande fatigue** alors que les mèches sont en place"
   - "**Écoulement clair et aqueux** par le nez, en particulier s'il augmente lorsque vous vous penchez en avant ; ou maux de tête intenses et raideur de la nuque"
   - "**Vision trouble ou double**, ou gonflement et douleur autour de l'œil augmentant rapidement"
