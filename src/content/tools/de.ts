@@ -3,7 +3,7 @@ import type { ToolStrings } from './types';
 const t: ToolStrings = {
   tag: 'Hilfsmittel',
   hubTitle: 'In wenigen Minuten gut vorbereitet',
-  hubIntro: 'Kurze, kostenlose Hilfsmittel für die Zeit vor und nach einer Nasenoperation. Sie laufen in Ihrem Browser, auf dieser Website wird nichts gespeichert.',
+  hubIntro: 'Kurze, kostenlose Hilfsmittel zu Nase, Ohr und Schlaf sowie für die Zeit vor und nach einer Operation. Sie laufen in Ihrem Browser, auf dieser Website wird nichts gespeichert.',
   open: 'Öffnen →',
   back: '← Alle Hilfsmittel',
   disclaimer: 'Dieses Hilfsmittel gibt allgemeine Informationen. Es stellt keine Diagnose und ersetzt keine Untersuchung.',
@@ -14,6 +14,9 @@ const t: ToolStrings = {
     'nefes-testi': { title: 'Warum ist meine Nase verstopft?', desc: 'Sieben kurze Aussagen, die Ihnen helfen, das Muster zu erkennen.' },
     'cerrah-kontrol-listesi': { title: 'Checkliste für die Wahl des Chirurgen', desc: 'Zehn Punkte, die Sie bei jeder Klinik prüfen sollten, auch bei mir.' },
     'burun-anatomisi': { title: 'Das Innere der Nase', desc: 'Tippen Sie auf einen Teil der Nase und sehen Sie, was er tut und wie er die Atmung behindern kann.' },
+    'kulak-testi': { title: 'Warum ist mein Ohr verstopft?', desc: 'Ohrenschmalz, Flüssigkeit oder Notfall? Mögliche Ursache und wann Sie zum Arzt sollten.' },
+    'horlama-testi': { title: 'Schnarchen oder Schlafapnoe?', desc: 'Zwölf kurze Sätze, die zeigen, ob Ihr Schnarchen abgeklärt werden sollte.' },
+    'ameliyat-sonrasi': { title: 'Ist das nach der Nasen-OP normal?', desc: 'Wählen Sie, was Sie bemerken: zu erwarten, anrufen oder Notfall?' },
   },
   assessment: {
     goal: 'Worüber möchten Sie sprechen?',

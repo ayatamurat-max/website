@@ -10,6 +10,7 @@ const post: Post = {
   date: '2026-10-22',
   cover: '/blog/rhinoplasty-abroad-aftercare.webp',
   shareImage: '/blog/rhinoplasty-abroad-aftercare.jpg',
+  tool: 'ameliyat-sonrasi',
   procedure: { href: '/international-patients', icon: 'rhinoplasty' },
   translations: {
     ru,

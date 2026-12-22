@@ -1,6 +1,7 @@
 // Etkileşimli araçlar. Metinler dil dosyalarında (tr.ts, en.ts ...), ekranlar src/app/components/tools altında.
 export const TOOL_SLUGS = [
   'on-degerlendirme', 'seyahat-planlayici', 'iyilesme-takvimi', 'nefes-testi', 'cerrah-kontrol-listesi', 'burun-anatomisi',
+  'kulak-testi', 'horlama-testi', 'ameliyat-sonrasi',
 ] as const;
 export type ToolSlug = (typeof TOOL_SLUGS)[number];
 

@@ -10,6 +10,7 @@ const post: Post = {
   date: '2026-10-16',
   cover: '/blog/sudden-hearing-loss.svg',
   shareImage: '/blog/sudden-hearing-loss.jpg',
+  tool: 'kulak-testi',
   translations: {
     ru,
     de,

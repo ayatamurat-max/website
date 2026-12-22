@@ -11,6 +11,7 @@ const post: Post = {
   date: '2027-01-26',
   cover: '/blog/why-is-my-ear-blocked.svg',
   shareImage: '/blog/why-is-my-ear-blocked.jpg',
+  tool: 'kulak-testi',
   relatedSlugs: ['sudden-hearing-loss', 'earwax-cotton-swabs'],
   consent: ['ventilasyon-tupu-miringotomi'],
   translations: { tr, en, de, fr, ru, bg },

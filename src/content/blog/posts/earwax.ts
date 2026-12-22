@@ -10,6 +10,7 @@ const post: Post = {
   date: '2026-10-08',
   cover: '/blog/earwax.svg',
   shareImage: '/blog/earwax.jpg',
+  tool: 'kulak-testi',
   translations: {
     ru,
     de,

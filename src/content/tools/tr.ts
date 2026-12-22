@@ -3,7 +3,7 @@ import type { ToolStrings } from './types';
 const t: ToolStrings = {
   tag: 'Araçlar',
   hubTitle: 'Birkaç dakikada hazırlanın',
-  hubIntro: 'Burun ameliyatı öncesi ve sonrası için kısa, ücretsiz araçlar. Tarayıcınızda çalışır; yazdıklarınız bu sitede saklanmaz.',
+  hubIntro: 'Burun, kulak ve uyku şikâyetleri ile ameliyat öncesi ve sonrası için kısa, ücretsiz araçlar. Tarayıcınızda çalışır; yazdıklarınız bu sitede saklanmaz.',
   open: 'Aç →',
   back: '← Tüm araçlar',
   disclaimer: 'Bu araç genel bilgi verir. Tanı koymaz ve muayenenin yerini tutmaz.',
@@ -14,6 +14,9 @@ const t: ToolStrings = {
     'nefes-testi': { title: 'Burnum neden tıkalı?', desc: 'Burun tıkanıklığınızın düzenini anlamanıza yardımcı yedi kısa soru.' },
     'cerrah-kontrol-listesi': { title: '', desc: '' },
     'burun-anatomisi': { title: 'Burnun içi', desc: 'Burnun bölümlerine dokunun; ne işe yaradıklarını ve nefesi nasıl tıkayabildiklerini görün.' },
+    'kulak-testi': { title: 'Kulağım neden tıkalı?', desc: 'Kir mi, sıvı mı, acil mi? Olası nedeni ve ne zaman muayene olmanız gerektiğini görün.' },
+    'horlama-testi': { title: 'Horlama mı, uyku apnesi mi?', desc: 'Horlamanızın değerlendirilmesi gerekip gerekmediğini gösteren on iki kısa cümle.' },
+    'ameliyat-sonrasi': { title: 'Burun ameliyatından sonra bu normal mi?', desc: 'Belirtinizi seçin; beklenen bir durum mu, aramanız mı gerekiyor, acil mi görün.' },
   },
   assessment: {
     goal: 'Ne hakkında görüşmek istersiniz?',

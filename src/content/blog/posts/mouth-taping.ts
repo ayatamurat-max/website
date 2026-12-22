@@ -10,6 +10,7 @@ const post: Post = {
   date: '2026-10-16',
   cover: '/blog/mouth-taping.svg',
   shareImage: '/blog/mouth-taping.jpg',
+  tool: 'horlama-testi',
   procedure: { href: '/septoplasti', icon: 'septoplasty' },
   translations: {
     ru,

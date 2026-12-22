@@ -9,6 +9,7 @@ const post: Post = {
   date: '2026-10-07',
   cover: '/blog/rhinoplasty-recovery.svg',
   shareImage: '/blog/rhinoplasty-recovery.jpg',
+  tool: 'ameliyat-sonrasi',
   procedure: { href: '/rinoplasti', icon: 'rhinoplasty' },
   translations: {
     ru,

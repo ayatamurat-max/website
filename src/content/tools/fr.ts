@@ -3,7 +3,7 @@ import type { ToolStrings } from './types';
 const t: ToolStrings = {
   tag: 'Outils',
   hubTitle: 'Bien se préparer en quelques minutes',
-  hubIntro: 'Des outils courts et gratuits pour l’avant et l’après d’une chirurgie du nez. Ils fonctionnent dans votre navigateur ; rien n’est enregistré sur ce site.',
+  hubIntro: 'Des outils courts et gratuits pour le nez, l’oreille et le sommeil, et pour l’avant et l’après d’une opération. Ils fonctionnent dans votre navigateur ; rien n’est enregistré sur ce site.',
   open: 'Ouvrir →',
   back: '← Tous les outils',
   disclaimer: 'Cet outil donne une information générale. Il ne pose pas de diagnostic et ne remplace pas un examen.',
@@ -14,6 +14,9 @@ const t: ToolStrings = {
     'nefes-testi': { title: 'Pourquoi mon nez est-il bouché ?', desc: 'Sept phrases à cocher pour comprendre votre type d’obstruction.' },
     'cerrah-kontrol-listesi': { title: 'Liste de contrôle pour choisir son chirurgien', desc: 'Dix points à vérifier auprès de toute clinique, y compris la mienne.' },
     'burun-anatomisi': { title: 'L’intérieur du nez', desc: 'Touchez une partie du nez pour voir son rôle et comment elle peut gêner la respiration.' },
+    'kulak-testi': { title: 'Pourquoi mon oreille est-elle bouchée ?', desc: 'Cérumen, liquide ou urgence ? Voyez la cause possible et quand consulter.' },
+    'horlama-testi': { title: 'Ronflement ou apnée du sommeil ?', desc: 'Douze phrases courtes pour savoir si votre ronflement doit être évalué.' },
+    'ameliyat-sonrasi': { title: 'Est-ce normal après une opération du nez ?', desc: 'Choisissez ce que vous remarquez : attendu, à signaler ou urgent ?' },
   },
   assessment: {
     goal: 'De quoi souhaitez-vous parler ?',

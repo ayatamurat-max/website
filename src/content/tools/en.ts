@@ -3,7 +3,7 @@ import type { ToolStrings } from './types';
 const t: ToolStrings = {
   tag: 'Tools',
   hubTitle: 'Plan and prepare in a few minutes',
-  hubIntro: 'Short, free tools for before and after nose surgery. They work in your browser and nothing you enter is stored on this site.',
+  hubIntro: 'Short, free tools for nose, ear and sleep problems, and for before and after surgery. They work in your browser and nothing you enter is stored on this site.',
   open: 'Open →',
   back: '← All tools',
   disclaimer: 'This tool gives general information. It does not make a diagnosis and does not replace an examination.',
@@ -14,6 +14,9 @@ const t: ToolStrings = {
     'nefes-testi': { title: 'Why is my nose blocked?', desc: 'Seven yes-or-no questions that help you understand the pattern of your blocked nose.' },
     'cerrah-kontrol-listesi': { title: 'Checklist for choosing a surgeon', desc: 'Ten questions to ask any clinic, including mine, before you book.' },
     'burun-anatomisi': { title: 'Inside the nose', desc: 'Tap the parts of the nose to see what they do and how they can block breathing.' },
+    'kulak-testi': { title: 'Why is my ear blocked?', desc: 'Wax, fluid or an emergency? See the possible cause and when to be examined.' },
+    'horlama-testi': { title: 'Snoring or sleep apnoea?', desc: 'Twelve short sentences that show whether your snoring should be assessed.' },
+    'ameliyat-sonrasi': { title: 'Is this normal after nose surgery?', desc: 'Choose what you notice and see whether it is expected, needs a call or is an emergency.' },
   },
   assessment: {
     goal: 'What would you like to talk about?',
