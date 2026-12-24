@@ -10,6 +10,9 @@
 .body { max-width: calc(820px + 2 * var(--spacing-md)); padding-top: 2.5rem; padding-bottom: 4rem; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 1.25rem; padding-top: 3rem; padding-bottom: 4.5rem; }
 
+.games h2 { font-size: 1.7rem; margin: 0; }
+.games .grid { padding-top: 1.25rem; }
+
 .card {
   display: flex; flex-direction: column; gap: 0.4rem;
   padding: 1.4rem 1.5rem; margin: 1.5rem 0;

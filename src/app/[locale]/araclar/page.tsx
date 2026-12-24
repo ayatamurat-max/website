@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { setRequestLocale } from 'next-intl/server';
 import { toolMetadata } from '@/content/tools/metadata';
 import { toolStrings } from '@/content/tools';
-import { TOOL_SLUGS } from '@/content/tools/types';
+import { GAMES, TOOL_SLUGS } from '@/content/tools/types';
 import ToolCard from '../../components/tools/ToolCard';
 import styles from '../../components/tools/tools.module.css';
 
@@ -26,7 +26,13 @@ export default async function ToolsPage({ params }: Params) {
         </div>
       </section>
       <div className={`container ${styles.grid}`}>
-        {TOOL_SLUGS.map((slug) => <ToolCard key={slug} slug={slug} />)}
+        {TOOL_SLUGS.filter((s) => !GAMES.includes(s)).map((slug) => <ToolCard key={slug} slug={slug} />)}
+      </div>
+      <div className={`container ${styles.games}`} id="oyunlar">
+        <h2>{t.games}</h2>
+        <div className={styles.grid}>
+          {TOOL_SLUGS.filter((s) => GAMES.includes(s)).map((slug) => <ToolCard key={slug} slug={slug} />)}
+        </div>
       </div>
     </>
   );

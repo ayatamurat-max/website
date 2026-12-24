@@ -2,6 +2,7 @@ import type { ToolStrings } from './types';
 
 const t: ToolStrings = {
   tag: 'Hilfsmittel',
+  games: 'Spiele', gameTag: 'Spiel',
   hubTitle: 'In wenigen Minuten gut vorbereitet',
   hubIntro: 'Kurze, kostenlose Hilfsmittel zu Nase, Ohr und Schlaf sowie für die Zeit vor und nach einer Operation. Sie laufen in Ihrem Browser, auf dieser Website wird nichts gespeichert.',
   open: 'Öffnen →',
@@ -17,6 +18,7 @@ const t: ToolStrings = {
     'kulak-testi': { title: 'Warum ist mein Ohr verstopft?', desc: 'Ohrenschmalz, Flüssigkeit oder Notfall? Mögliche Ursache und wann Sie zum Arzt sollten.' },
     'horlama-testi': { title: 'Schnarchen oder Schlafapnoe?', desc: 'Zwölf kurze Sätze, die zeigen, ob Ihr Schnarchen abgeklärt werden sollte.' },
     'ameliyat-sonrasi': { title: 'Ist das nach der Nasen-OP normal?', desc: 'Wählen Sie, was Sie bemerken: zu erwarten, anrufen oder Notfall?' },
+    'kristal-oyunu': { title: 'Bringen Sie die Ohrkristalle nach Hause', desc: 'Drehen Sie den Kopf langsam und führen Sie die losen Kristalle zurück. So verstehen Sie spielend, wie Schwindel entsteht.' },
   },
   assessment: {
     goal: 'Worüber möchten Sie sprechen?',

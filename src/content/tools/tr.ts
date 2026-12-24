@@ -2,6 +2,7 @@ import type { ToolStrings } from './types';
 
 const t: ToolStrings = {
   tag: 'Araçlar',
+  games: 'Oyunlar', gameTag: 'Oyun',
   hubTitle: 'Birkaç dakikada hazırlanın',
   hubIntro: 'Burun, kulak ve uyku şikâyetleri ile ameliyat öncesi ve sonrası için kısa, ücretsiz araçlar. Tarayıcınızda çalışır; yazdıklarınız bu sitede saklanmaz.',
   open: 'Aç →',
@@ -17,6 +18,7 @@ const t: ToolStrings = {
     'kulak-testi': { title: 'Kulağım neden tıkalı?', desc: 'Kir mi, sıvı mı, acil mi? Olası nedeni ve ne zaman muayene olmanız gerektiğini görün.' },
     'horlama-testi': { title: 'Horlama mı, uyku apnesi mi?', desc: 'Horlamanızın değerlendirilmesi gerekip gerekmediğini gösteren on iki kısa cümle.' },
     'ameliyat-sonrasi': { title: 'Burun ameliyatından sonra bu normal mi?', desc: 'Belirtinizi seçin; beklenen bir durum mu, aramanız mı gerekiyor, acil mi görün.' },
+    'kristal-oyunu': { title: 'Kristalleri yerine oturt', desc: 'Başı yavaşça çevirin, kaçan kulak kristallerini yuvasına götürün. Vertigonun nasıl oluştuğunu oynayarak görün.' },
   },
   assessment: {
     goal: 'Ne hakkında görüşmek istersiniz?',

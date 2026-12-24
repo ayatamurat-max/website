@@ -2,6 +2,7 @@ import type { ToolStrings } from './types';
 
 const t: ToolStrings = {
   tag: 'Tools',
+  games: 'Games', gameTag: 'Game',
   hubTitle: 'Plan and prepare in a few minutes',
   hubIntro: 'Short, free tools for nose, ear and sleep problems, and for before and after surgery. They work in your browser and nothing you enter is stored on this site.',
   open: 'Open →',
@@ -17,6 +18,7 @@ const t: ToolStrings = {
     'kulak-testi': { title: 'Why is my ear blocked?', desc: 'Wax, fluid or an emergency? See the possible cause and when to be examined.' },
     'horlama-testi': { title: 'Snoring or sleep apnoea?', desc: 'Twelve short sentences that show whether your snoring should be assessed.' },
     'ameliyat-sonrasi': { title: 'Is this normal after nose surgery?', desc: 'Choose what you notice and see whether it is expected, needs a call or is an emergency.' },
+    'kristal-oyunu': { title: 'Bring the ear crystals home', desc: 'Turn the head slowly and guide the loose ear crystals back. See how vertigo happens while you play.' },
   },
   assessment: {
     goal: 'What would you like to talk about?',

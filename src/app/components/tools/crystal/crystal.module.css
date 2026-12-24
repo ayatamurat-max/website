@@ -1,0 +1,57 @@
+/* Oyun sahnesi iki temada da koyudur; sayfanın geri kalanı siteyle aynı */
+.game { scroll-margin-top: 92px; max-width: 520px; margin: 0 auto; user-select: none; -webkit-user-select: none; }
+.hud { display: flex; align-items: center; gap: 1rem; margin-bottom: 0.6rem; font-weight: 600; color: var(--color-primary); font-size: 0.95rem; white-space: nowrap; }
+.meter { flex: 1; display: flex; align-items: center; gap: 0.6rem; min-width: 0; }
+.bar { flex: 1; height: 12px; border-radius: 6px; background: #DCE4EC; overflow: hidden; min-width: 60px; }
+.bar i { display: block; height: 100%; width: 0; border-radius: 6px; background: #00B4D8; }
+.bar .warm { background: #E5A93C; }
+.bar .hot { background: #C0392B; }
+
+.stage { position: relative; aspect-ratio: 1; border-radius: 24px; overflow: hidden; background: radial-gradient(circle at 50% 45%, #1D4A73, #0A192F 72%); touch-action: none; cursor: grab; outline-offset: 3px; }
+.stage:active { cursor: grabbing; }
+.stage > svg { display: block; width: 100%; height: 100%; }
+.dial { fill: none; stroke: rgba(255, 255, 255, 0.16); stroke-width: 2; stroke-dasharray: 2 16; }
+.hint { transition: opacity 0.6s; }
+.hint path { fill: none; stroke: #FFE9B0; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.home, .posture, .gravity { position: absolute; color: #fff; font-size: 0.85rem; font-weight: 600; line-height: 1.2; pointer-events: none; }
+.home { top: 14px; left: 16px; display: flex; align-items: center; gap: 6px; font-size: 1.05rem; }
+.legend { display: flex; gap: 1.1rem; margin: 0 0 0.6rem; font-size: 0.9rem; line-height: 1.3; color: var(--color-text-light); }
+.legend span { display: flex; align-items: center; gap: 7px; }
+.legend i { width: 13px; height: 13px; border-radius: 4px; }
+.nest { background: #E5A93C; }
+.sensor { background: #F59BB5; }
+.home svg { width: 24px; height: 24px; }
+.posture { bottom: 14px; left: 16px; max-width: 30%; }
+.gravity { bottom: 14px; right: 16px; display: flex; flex-direction: column; align-items: flex-end; gap: 4px; max-width: 28%; text-align: right; }
+.gravity svg { width: 12px; height: 24px; flex: none; fill: none; stroke: #8FDDF3; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+
+.card { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; background: rgba(10, 25, 47, 0.9); color: #fff; text-align: center; overflow: auto; touch-action: auto; cursor: auto; }
+.card[hidden] { display: none; }
+.card > div { max-width: 360px; }
+.card h2 { color: #fff; font-size: 1.45rem; line-height: 1.2; margin: 0 0 0.5rem; }
+.card p { margin: 0 0 0.7rem; line-height: 1.5; font-size: 0.98rem; color: #DCE8F2; }
+.cardButtons { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1rem; }
+.cardButtons button { min-height: 48px; padding: 0.6rem 1.2rem; border-radius: 24px; font: inherit; font-weight: 600; cursor: pointer; }
+.primary { background: #E5A93C; color: #0A192F; border: 0; }
+.secondary { background: none; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.55); }
+.card .stars { margin: 0 0 0.4rem; }
+.star { width: 38px; height: 38px; margin: 0 2px; fill: rgba(255, 255, 255, 0.18); }
+.starOn { fill: #E5A93C; }
+
+.msg { min-height: 3em; margin: 0.8rem 0 0.5rem; text-align: center; line-height: 1.5; font-weight: 600; color: var(--color-primary); }
+.lean { position: relative; height: 10px; border-radius: 5px; background: linear-gradient(90deg, #C0392B, #E5A93C 22%, #9BD8E6 40%, #9BD8E6 60%, #E5A93C 78%, #C0392B); margin: 1.2rem 1rem; }
+.lean[hidden], .buttons[hidden] { display: none; }
+.lean i { position: absolute; top: 50%; left: 50%; width: 26px; height: 26px; margin: -13px 0 0 -13px; border-radius: 50%; background: #fff; border: 4px solid #0A192F; }
+.buttons { display: flex; justify-content: center; gap: 1.2rem; }
+.buttons button { width: 84px; height: 60px; border-radius: 30px; border: 2px solid var(--color-primary); background: #fff; cursor: pointer; touch-action: none; -webkit-touch-callout: none; }
+.buttons button:active { background: #DFF5FA; }
+.buttons svg { width: 30px; height: 30px; fill: none; stroke: var(--color-primary); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+
+.story { margin-top: 2.5rem; }
+.story h2 { font-size: 1.4rem; margin: 2rem 0 0.6rem; }
+.story p { line-height: 1.7; margin: 0 0 1rem; }
+.note, .urgent { padding: 1rem 1.2rem; border-radius: 0 var(--radius-md) var(--radius-md) 0; line-height: 1.6; margin: 0 0 1.25rem; }
+.note { background: #FFF6E3; border-left: 3px solid var(--color-accent); }
+.urgent { background: #FDECEA; border-left: 3px solid #B3261E; }
+.note strong, .urgent strong { display: block; margin-bottom: 0.2rem; }
+@media (prefers-reduced-motion: reduce) { .hint { transition: none; } }

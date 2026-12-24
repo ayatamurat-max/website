@@ -1,9 +1,12 @@
 // Etkileşimli araçlar. Metinler dil dosyalarında (tr.ts, en.ts ...), ekranlar src/app/components/tools altında.
 export const TOOL_SLUGS = [
   'on-degerlendirme', 'seyahat-planlayici', 'iyilesme-takvimi', 'nefes-testi', 'cerrah-kontrol-listesi', 'burun-anatomisi',
-  'kulak-testi', 'horlama-testi', 'ameliyat-sonrasi',
+  'kulak-testi', 'horlama-testi', 'ameliyat-sonrasi', 'kristal-oyunu',
 ] as const;
 export type ToolSlug = (typeof TOOL_SLUGS)[number];
+
+/** Araçlar sayfasında ayrı "Oyunlar" başlığı altında durur */
+export const GAMES: readonly string[] = ['kristal-oyunu'];
 
 /** Sağlık turizmi araçları Türkçede yoktur (planlayıcıda fiyat var). */
 const NOT_IN_TURKISH: string[] = ['seyahat-planlayici', 'cerrah-kontrol-listesi'];
@@ -48,6 +51,8 @@ export type ChecklistStrings = { items: { q: string; why: string }[]; progress: 
 export type AnatomyStrings = { hint: string; parts: { id: string; name: string; job: string; problem: string }[] };
 
 export type ToolStrings = {
+  /** Araçlar sayfasındaki ikinci başlık ve oyun kartının etiketi */
+  games: string; gameTag: string;
   tag: string; hubTitle: string; hubIntro: string; open: string; back: string; disclaimer: string;
   info: Record<ToolSlug, Info>;
   assessment: AssessmentStrings;

@@ -17,6 +17,8 @@ import Checklist from '../../../components/tools/Checklist';
 import Anatomy from '../../../components/tools/Anatomy';
 import Quiz from '../../../components/tools/Quiz';
 import Postop from '../../../components/tools/Postop';
+import Crystal from '../../../components/tools/crystal/Crystal';
+import { crystalStrings } from '@/content/tools/crystal';
 import styles from '../../../components/tools/tools.module.css';
 
 type Params = { params: Promise<{ locale: string; tool: string }> };
@@ -62,6 +64,7 @@ export default async function ToolPage({ params }: Params) {
         {tool === 'kulak-testi' && <Quiz t={c.ear} common={c} rules={EAR_RULES} links={links} />}
         {tool === 'horlama-testi' && <Quiz t={c.snore} common={c} rules={SNORE_RULES} links={links} />}
         {tool === 'ameliyat-sonrasi' && <Postop common={c} locale={locale} email={t.assessment.email} />}
+        {tool === 'kristal-oyunu' && <Crystal t={crystalStrings(locale)} />}
         {sources && (
           <div className={styles.sources}>
             {c.sources}

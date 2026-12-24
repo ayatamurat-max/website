@@ -2,6 +2,7 @@ import type { ToolStrings } from './types';
 
 const t: ToolStrings = {
   tag: 'Outils',
+  games: 'Jeux', gameTag: 'Jeu',
   hubTitle: 'Bien se préparer en quelques minutes',
   hubIntro: 'Des outils courts et gratuits pour le nez, l’oreille et le sommeil, et pour l’avant et l’après d’une opération. Ils fonctionnent dans votre navigateur ; rien n’est enregistré sur ce site.',
   open: 'Ouvrir →',
@@ -17,6 +18,7 @@ const t: ToolStrings = {
     'kulak-testi': { title: 'Pourquoi mon oreille est-elle bouchée ?', desc: 'Cérumen, liquide ou urgence ? Voyez la cause possible et quand consulter.' },
     'horlama-testi': { title: 'Ronflement ou apnée du sommeil ?', desc: 'Douze phrases courtes pour savoir si votre ronflement doit être évalué.' },
     'ameliyat-sonrasi': { title: 'Est-ce normal après une opération du nez ?', desc: 'Choisissez ce que vous remarquez : attendu, à signaler ou urgent ?' },
+    'kristal-oyunu': { title: 'Ramenez les cristaux de l’oreille', desc: 'Tournez doucement la tête et guidez les cristaux échappés. Comprenez en jouant comment naît le vertige.' },
   },
   assessment: {
     goal: 'De quoi souhaitez-vous parler ?',

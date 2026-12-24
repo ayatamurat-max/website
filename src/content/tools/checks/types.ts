@@ -75,6 +75,10 @@ export const SOURCES: Record<string, { name: string; url: string }[]> = {
   'ameliyat-sonrasi': [
     { name: 'The Princess Alexandra Hospital NHS Trust. After Nasal Surgery', url: 'https://www.pah.nhs.uk/wp-content/uploads/2026/07/After_Nasal_Surgery_PIL_-_v1.pdf' },
   ],
+  'kristal-oyunu': [
+    { name: 'AAO-HNS. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)', url: 'https://pubmed.ncbi.nlm.nih.gov/28248609/' },
+    { name: 'NHS. Vertigo', url: 'https://www.nhs.uk/conditions/vertigo/' },
+  ],
 };
 
 export type Entry = { title: string; text: string };
