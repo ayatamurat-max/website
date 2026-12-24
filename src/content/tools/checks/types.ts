@@ -11,7 +11,7 @@ export const EAR_RULES: Rule[] = [
   { id: 'behind', level: 'now', any: ['behind'] },
   { id: 'sudden', level: 'now', any: ['sudden'], link: '/blog/sudden-hearing-loss' },
   { id: 'pain', level: 'soon', any: ['pain'] },
-  { id: 'ring', level: 'soon', any: ['ring'] },
+  { id: 'ring', level: 'soon', any: ['ring'], link: '/blog/what-is-vertigo-bppv-ear-crystals' },
   { id: 'long', level: 'soon', any: ['long'] },
   { id: 'child', level: 'info', any: ['child'] },
   { id: 'cold', level: 'info', any: ['cold'] },

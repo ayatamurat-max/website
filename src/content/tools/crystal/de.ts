@@ -15,6 +15,7 @@ const t: CrystalStrings = {
     { title: 'Was passiert wirklich?', text: 'Im Innenohr gibt es winzige Kristalle, die die Schwerkraft wahrnehmen. Lösen sich einige und geraten in einen der Bogengänge, ziehen sie bei jeder Kopfbewegung die Flüssigkeit im Gang mit. Das Gehirn versteht das als „ich drehe mich“, und die Augen zucken. Dieser kurze Schwindel beim Umdrehen im Bett oder beim Blick nach oben heißt gutartiger Lagerungsschwindel (BPLS).' },
     { title: 'Wie nah ist das Spiel an der Wirklichkeit?', text: 'Es stimmt, dass die Kristalle mit der Schwerkraft gleiten, dass schnelle Bewegung den Schwindel verstärkt und dass Abwarten hilft. Der Arzt dreht Ihren Kopf aber nicht wie ein Rad; er folgt demselben Weg in wenigen Schritten, indem er Kopf und Körper zur Seite dreht. Den meisten Patienten geht es nach einer oder wenigen Behandlungen besser.' },
   ],
+  article: 'Artikel über Schwindel lesen →',
   note: { title: 'Dieses Spiel ist keine Behandlung', text: 'Welches Ohr und welcher Bogengang betroffen ist, zeigt nur die Untersuchung. Ein Manöver für das falsche Ohr oder den falschen Gang hilft nicht und kann die Beschwerden verstärken. Probieren Sie das Gespielte nicht an sich selbst aus.' },
   urgent: { title: 'Sofort in die Notaufnahme oder 112 (oder die örtliche Notrufnummer) bei', text: 'Schwindel zusammen mit Doppeltsehen oder Sehverlust, Hörverlust, Sprachstörung, Schwäche oder Taubheit in Arm oder Bein oder Kopfschmerzen, wie Sie sie noch nie so stark hatten.' },
 };

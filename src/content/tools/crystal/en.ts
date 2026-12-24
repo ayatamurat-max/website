@@ -15,6 +15,7 @@ const t: CrystalStrings = {
     { title: 'What really happens?', text: 'Your inner ear has tiny crystals that sense gravity. If some come loose and slip into one of the semicircular canals, they drag the fluid in the canal whenever you move your head. The brain reads this as “I am spinning”, and the eyes flicker. This short dizziness, which comes when you turn over in bed or look up, is called benign paroxysmal positional vertigo (BPPV).' },
     { title: 'How close is the game to reality?', text: 'It is true that the crystals slide with gravity, that fast movement makes the spinning worse and that waiting helps. A doctor does not turn your head like a wheel, though; the same path is followed in a few steps, by turning your head and body to the side. Most patients feel better after one or a few treatments.' },
   ],
+  article: 'Read the article on vertigo →',
   note: { title: 'This game is not a treatment', text: 'Which ear and which canal is affected can only be found by an examination. A manoeuvre for the wrong ear or the wrong canal does not work and can make things worse. Do not try on yourself what you did in the game.' },
   urgent: { title: 'Go to an emergency department or call 112 (or your local number) if you have', text: 'Dizziness together with double vision or loss of vision, hearing loss, trouble speaking, weakness or numbness in an arm or leg, or a headache more severe than you have ever had.' },
 };

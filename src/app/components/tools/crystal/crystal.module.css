@@ -50,6 +50,7 @@
 .story { margin-top: 2.5rem; }
 .story h2 { font-size: 1.4rem; margin: 2rem 0 0.6rem; }
 .story p { line-height: 1.7; margin: 0 0 1rem; }
+.article { display: inline-block; padding: 0.4rem 0; color: #00708A; font-weight: 600; }
 .note, .urgent { padding: 1rem 1.2rem; border-radius: 0 var(--radius-md) var(--radius-md) 0; line-height: 1.6; margin: 0 0 1.25rem; }
 .note { background: #FFF6E3; border-left: 3px solid var(--color-accent); }
 .urgent { background: #FDECEA; border-left: 3px solid #B3261E; }

@@ -15,6 +15,7 @@ const t: CrystalStrings = {
     { title: 'Gerçekte ne oluyor?', text: 'İç kulakta yer çekimini algılayan minik kristaller vardır. Yerinden kopan kristaller yarım daire kanallarından birine kaçarsa, başınızı oynattığınızda kanaldaki sıvıyı sürükler. Beyin bunu “dönüyorum” diye okur ve gözler titrer. Yatakta dönünce ya da yukarı bakınca gelen, kısa süren bu baş dönmesinin adı iyi huylu pozisyonel vertigodur (BPPV).' },
     { title: 'Oyun gerçeğe ne kadar benziyor?', text: 'Kristallerin yer çekimiyle kayması, hızlı harekette dönmenin artması ve beklemenin işe yaraması gerçektir. Hekim ise başı böyle bir çark gibi döndürmez; aynı yolu başınızı ve gövdenizi yana çevirerek, birkaç adımda izler. Çoğu hasta bir ya da birkaç uygulamada rahatlar.' },
   ],
+  article: 'Vertigo yazısını okuyun →',
   note: { title: 'Bu oyun tedavi değildir', text: 'Hangi kulağın ve hangi kanalın etkilendiği muayeneyle anlaşılır. Yanlış kulağa ya da yanlış kanala yapılan manevra işe yaramaz, şikâyeti artırabilir. Oynadıklarınızı kendi başınıza uygulamayın.' },
   urgent: { title: 'Bunlar varsa hemen acile gidin ya da 112’yi arayın', text: 'Baş dönmesiyle birlikte çift görme ya da görme kaybı, işitme kaybı, konuşma bozukluğu, kol ya da bacakta güçsüzlük veya uyuşma, daha önce yaşamadığınız şiddette baş ağrısı.' },
 };

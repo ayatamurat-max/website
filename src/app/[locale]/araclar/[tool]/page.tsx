@@ -64,7 +64,7 @@ export default async function ToolPage({ params }: Params) {
         {tool === 'kulak-testi' && <Quiz t={c.ear} common={c} rules={EAR_RULES} links={links} />}
         {tool === 'horlama-testi' && <Quiz t={c.snore} common={c} rules={SNORE_RULES} links={links} />}
         {tool === 'ameliyat-sonrasi' && <Postop common={c} locale={locale} email={t.assessment.email} />}
-        {tool === 'kristal-oyunu' && <Crystal t={crystalStrings(locale)} />}
+        {tool === 'kristal-oyunu' && <Crystal t={crystalStrings(locale)} article={links.find((x) => x === '/blog/what-is-vertigo-bppv-ear-crystals')} />}
         {sources && (
           <div className={styles.sources}>
             {c.sources}
