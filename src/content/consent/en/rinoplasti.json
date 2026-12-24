@@ -1,8 +1,8 @@
 {
  "code": "01",
  "meta": {
-  "date": "22.12.2026",
-  "rev": "02"
+  "date": "24.12.2026",
+  "rev": "03"
  },
  "type": "surgical",
  "aesthetic": true,
@@ -164,7 +164,7 @@
   ]
  },
  "emergency": [
-  "**Nosebleed that does not stop or is very heavy** despite a few minutes of pressure and ice",
+  "**Very heavy nosebleed**, or a **nosebleed that does not stop** after 15 minutes of steady pressure and ice",
   "**Increasing nasal blockage, severe pain and swelling of the nose** in the days after surgery (may be a sign of a septal haematoma/abscess)",
   "**Fever of 38 °C or more**, increasing pain, redness or foul-smelling discharge from the nose",
   "**Sudden high fever, skin rash, dizziness or weakness** while packs are in place",

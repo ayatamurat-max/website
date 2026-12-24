@@ -1,4 +1,7 @@
 code: "02"
+meta:
+  date: "24.12.2026"
+  rev: "01"
 type: surgical
 aesthetic: false
 title: "Septoplasty"
@@ -106,9 +109,9 @@ risks:
       text: "Extremely rare with septoplasty; the risk is slightly higher when combined with sinus surgery such as FESS and is explained on a separate consent form."
 
 emergency:
-  - "**Nosebleed that does not stop or is very heavy** despite a few minutes of pressure and ice, or blood running continuously into the mouth"
+  - "**Very heavy nosebleed**, or a **nosebleed that does not stop** after 15 minutes of steady pressure and ice, or blood running continuously into the mouth"
   - "**Increasing nasal blockage, severe pain and swelling of the nose** in the days after surgery (may be a sign of a septal haematoma/abscess)"
-  - "**Fever above 38.5 °C** or foul-smelling discharge"
+  - "**Fever of 38 °C or more** or foul-smelling discharge"
   - "**Sudden high fever, skin rash, dizziness or weakness** while packs/splints are in place"
   - "**Clear, watery discharge** from the nose, especially if it increases when you lean forward; severe headache or neck stiffness"
   - "**Blurred or double vision**, or swelling around the eye"

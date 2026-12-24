@@ -1,4 +1,7 @@
 code: "02"
+meta:
+  date: "24.12.2026"
+  rev: "01"
 type: surgical
 aesthetic: false
 title: "Septumplastik"
@@ -106,9 +109,9 @@ risks:
       text: "Bei einer Septumplastik äußerst selten; das Risiko ist etwas höher, wenn sie mit einer Nasennebenhöhlenoperation wie FESS kombiniert wird, und wird auf einem separaten Aufklärungsbogen erläutert."
 
 emergency:
-  - "**Nasenbluten, das nicht aufhört oder sehr stark ist**, obwohl Sie einige Minuten lang Druck ausgeübt und Eis aufgelegt haben, oder Blut, das ständig in den Mund läuft"
+  - "**Sehr starkes Nasenbluten** oder **Nasenbluten, das nicht aufhört**, obwohl Sie 15 Minuten lang ununterbrochen Druck ausgeübt und Eis aufgelegt haben, oder Blut, das ständig in den Mund läuft"
   - "**Zunehmende Nasenatmungsbehinderung, starke Schmerzen und Schwellung der Nase** in den Tagen nach der Operation (kann ein Zeichen für ein Septumhämatom/einen Septumabszess sein)"
-  - "**Fieber über 38,5 °C** oder übel riechende Absonderung"
+  - "**Fieber ab 38 °C** oder übel riechende Absonderung"
   - "**Plötzliches hohes Fieber, Hautausschlag, Schwindel oder Schwäche**, während Tamponaden/Schienen in der Nase liegen"
   - "**Klare, wässrige Absonderung** aus der Nase, besonders wenn sie beim Vorbeugen zunimmt; starke Kopfschmerzen oder Nackensteifigkeit"
   - "**Verschwommenes Sehen oder Doppelbilder** oder Schwellung um das Auge"

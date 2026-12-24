@@ -1,7 +1,7 @@
 code: "01"
 meta:
-  date: "22.12.2026"
-  rev: "02"
+  date: "24.12.2026"
+  rev: "03"
 type: surgical
 aesthetic: true
 title: "Rinoplasti"
@@ -119,7 +119,7 @@ risks:
       text: "Teknik olarak başarılı bir sonuca rağmen kişi yeni görünümüne uyum sağlamakta zorlanabilir. Beklentilerin ameliyat öncesi açıkça konuşulması bu riski azaltır."
 
 emergency:
-  - "Birkaç dakikalık baskıya ve buz uygulamasına rağmen **durmayan veya çok yoğun burun kanaması**"
+  - "**Çok yoğun burun kanaması** veya 15 dakika kesintisiz baskıya ve buz uygulamasına rağmen **durmayan kanama**"
   - "Ameliyattan sonraki günlerde **artan burun tıkanıklığı, burunda şiddetli ağrı ve şişlik** (septum hematomu/apsesi belirtisi olabilir)"
   - "**38 °C ve üzeri ateş**, burunda giderek artan ağrı, kızarıklık veya kötü kokulu akıntı"
   - "Tampon varken **ani yüksek ateş, ciltte döküntü, baş dönmesi veya halsizlik**"

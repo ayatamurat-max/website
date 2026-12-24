@@ -1,8 +1,8 @@
 {
  "code": "01",
  "meta": {
-  "date": "22.12.2026",
-  "rev": "02"
+  "date": "24.12.2026",
+  "rev": "03"
  },
  "type": "surgical",
  "aesthetic": true,
@@ -164,7 +164,7 @@
   ]
  },
  "emergency": [
-  "**Nasenbluten, das nicht aufhört oder sehr stark ist**, obwohl Sie einige Minuten lang Druck ausgeübt und Eis aufgelegt haben",
+  "**Sehr starkes Nasenbluten** oder **Nasenbluten, das nicht aufhört**, obwohl Sie 15 Minuten lang ununterbrochen Druck ausgeübt und Eis aufgelegt haben",
   "**Zunehmende Nasenatmungsbehinderung, starke Schmerzen und Schwellung der Nase** in den Tagen nach der Operation (kann ein Zeichen für ein Septumhämatom/einen Septumabszess sein)",
   "**Fieber ab 38 °C**, zunehmende Schmerzen, Rötung oder übel riechende Absonderung aus der Nase",
   "**Plötzliches hohes Fieber, Hautausschlag, Schwindel oder Schwäche**, während Tamponaden in der Nase liegen",

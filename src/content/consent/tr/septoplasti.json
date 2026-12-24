@@ -1,5 +1,9 @@
 {
  "code": "02",
+ "meta": {
+  "date": "24.12.2026",
+  "rev": "01"
+ },
  "type": "surgical",
  "aesthetic": false,
  "title": "Septoplasti",
@@ -146,9 +150,9 @@
   ]
  },
  "emergency": [
-  "Birkaç dakikalık baskıya ve buz uygulamasına rağmen **durmayan veya çok yoğun burun kanaması**, ağızdan sürekli kan gelmesi",
+  "**Çok yoğun burun kanaması** veya 15 dakika kesintisiz baskıya ve buz uygulamasına rağmen **durmayan kanama**, ağızdan sürekli kan gelmesi",
   "Ameliyattan sonraki günlerde **artan burun tıkanıklığı, burunda şiddetli ağrı ve şişlik** (septum hematomu/apsesi belirtisi olabilir)",
-  "**38,5 °C üzerinde ateş**, kötü kokulu akıntı",
+  "**38 °C ve üzeri ateş**, kötü kokulu akıntı",
   "Tampon/atel varken **ani yüksek ateş, ciltte döküntü, baş dönmesi veya halsizlik**",
   "Burundan, özellikle öne eğilince artan **berrak, sulu akıntı**, şiddetli baş ağrısı veya ense sertliği",
   "**Görmede bulanıklık, çift görme** veya göz çevresinde şişlik",

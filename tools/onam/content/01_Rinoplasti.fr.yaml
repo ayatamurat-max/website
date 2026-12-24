@@ -1,7 +1,7 @@
 code: "01"
 meta:
-  date: "22.12.2026"
-  rev: "02"
+  date: "24.12.2026"
+  rev: "03"
 type: surgical
 aesthetic: true
 title: "Rhinoplastie"
@@ -119,7 +119,7 @@ risks:
       text: "Malgré un résultat techniquement réussi, une personne peut avoir du mal à s'habituer à sa nouvelle apparence. Discuter ouvertement des attentes avant l'opération réduit ce risque."
 
 emergency:
-  - "**Saignement de nez qui ne s'arrête pas ou très abondant** malgré quelques minutes de compression et l'application de glace"
+  - "**Saignement de nez très abondant**, ou **qui ne s'arrête pas** après 15 minutes de compression continue et l'application de glace"
   - "**Obstruction nasale croissante, douleur intense et gonflement du nez** dans les jours suivant l'opération (peut être le signe d'un hématome/abcès de la cloison)"
   - "**Fièvre de 38 °C ou plus**, douleur croissante, rougeur ou écoulement nasal malodorant"
   - "**Forte fièvre soudaine, éruption cutanée, vertiges ou grande fatigue** alors que les mèches sont en place"
